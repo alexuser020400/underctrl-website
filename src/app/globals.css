@@ -1,9 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #111315;
-  --surface: #191c1f;
-  --surface-elevated: #22262a;
+  color-scheme: dark;
+  --background: #16191c;
+  --surface: #1e2226;
+  --surface-elevated: #282d32;
   --foreground: #f3f4f1;
   --foreground-secondary: #a7afb7;
   --foreground-muted: #767e86;

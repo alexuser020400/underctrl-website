@@ -26,7 +26,7 @@ export function HeroSection() {
             className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--foreground-secondary)]"
           >
             <span className="h-2 w-2 rounded-full bg-[var(--lime)] shadow-[0_0_15px_rgba(201,255,61,0.8)]" />
-            Digital systems for growing businesses
+            Websites, automation and AI — for growing businesses
           </motion.div>
 
           <motion.h1
@@ -74,8 +74,8 @@ export function HeroSection() {
             }}
             className="mt-9 flex flex-col gap-3 sm:flex-row"
           >
-            <ButtonLink href="#contact">Start your project</ButtonLink>
-            <ButtonLink href="#solutions" variant="secondary">
+            <ButtonLink href="/contact">Start your project</ButtonLink>
+            <ButtonLink href="/services" variant="secondary">
               Explore solutions
             </ButtonLink>
           </motion.div>

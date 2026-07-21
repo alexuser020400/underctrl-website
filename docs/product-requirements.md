@@ -1,12 +1,12 @@
-# APNEXIO Digital Hub — Product Requirements
+# Under Ctrl Digital Services — Product Requirements
 
 ## 1. Product Overview
 
-APNEXIO Digital Hub is a bilingual digital technology studio website for Greek and international small and growing businesses.
+Under Ctrl Digital Services is a bilingual digital technology studio website for Greek and international small and growing businesses.
 
 The website must function as:
 
-- the official online presence of APNEXIO
+- the official online presence of Under Ctrl
 - a lead-generation website
 - a showcase for future interactive solution demos
 - a clear explanation of services through practical business outcomes
@@ -22,15 +22,15 @@ The website must be suitable for real public use and designed to evolve without 
 
 ### Brand name
 
-APNEXIO
+Under Ctrl
 
 ### Descriptor
 
-Digital Hub
+Digital Services
 
 ### Primary positioning
 
-APNEXIO helps small businesses improve their online presence, automate repetitive work, and create better digital customer experiences.
+Under Ctrl helps small businesses improve their online presence, automate repetitive work, and create better digital customer experiences.
 
 ### Core message
 
@@ -89,7 +89,7 @@ The website must:
 3. Encourage visitors to submit an enquiry.
 4. Support Greek and English from the beginning.
 5. Showcase future interactive demos.
-6. Demonstrate APNEXIO's design and technical capabilities.
+6. Demonstrate Under Ctrl's design and technical capabilities.
 7. Perform well on desktop and mobile.
 8. Support future expansion without a full rebuild.
 9. Store genuine enquiries safely.
@@ -229,22 +229,6 @@ Business outcome:
 
 AI is used only where it saves time or improves customer experience.
 
-### 7.8 AI-Assisted Short-Form Video Editing
-
-Examples:
-
-- subtitles
-- silence removal
-- resizing for social platforms
-- audio cleanup
-- video highlights
-- basic B-roll support
-- script assistance
-
-Business outcome:
-
-Faster production of professional short-form social content.
-
 ---
 
 ## 8. Initial Pages
@@ -274,7 +258,7 @@ The homepage should include:
 4. Services overview
 5. Practical examples
 6. Interactive demos area
-7. APNEXIO process
+7. Under Ctrl process
 8. Brand principles
 9. About section
 10. Strong contact call to action
@@ -352,7 +336,7 @@ Requirements:
 
 ## 13. Database Scope
 
-The APNEXIO website must use its own database.
+The Under Ctrl website must use its own database.
 
 The database may store:
 

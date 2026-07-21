@@ -6,10 +6,11 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const navigation = [
-  { label: "Services", href: "#services" },
-  { label: "Solutions", href: "#solutions" },
-  { label: "Showcase", href: "#showcase" },
-  { label: "About", href: "#about" },
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "Portfolio", href: "/portfolio" },
+  { label: "About us", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function MobileMenu() {
@@ -52,7 +53,7 @@ export function MobileMenu() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[60] bg-[#111315]/98 backdrop-blur-2xl lg:hidden"
+            className="fixed inset-0 z-[60] bg-[#16191c]/98 backdrop-blur-2xl lg:hidden"
           >
             <motion.nav
               aria-label="Mobile navigation"
@@ -93,15 +94,16 @@ export function MobileMenu() {
 
               <div className="mt-auto pb-10 pt-12">
                 <Link
-                  href="#contact"
+                  href="/contact"
                   onClick={closeMenu}
+                  style={{ color: "#111315" }}
                   className="flex min-h-14 w-full items-center justify-center rounded-full bg-[var(--lime)] px-6 font-semibold text-[#111315] transition-transform active:scale-[0.98]"
                 >
                   Start your project
                 </Link>
 
                 <div className="mt-6 flex items-center justify-between text-sm text-[var(--foreground-secondary)]">
-                  <span>APNEXIO Digital Hub</span>
+                  <span>Under Ctrl Digital Services</span>
 
                   <button
                     type="button"

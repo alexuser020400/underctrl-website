@@ -1,8 +1,8 @@
-# APNEXIO Digital Hub — Brand Direction
+# Under Ctrl Digital Services — Brand Direction
 
 ## 1. Brand Overview
 
-APNEXIO is a premium digital technology studio helping small and growing businesses build stronger digital experiences, automate repetitive work, and connect their tools, content, data, and customer journeys.
+Under Ctrl is a premium digital technology studio helping small and growing businesses build stronger digital experiences, automate repetitive work, and connect their tools, content, data, and customer journeys.
 
 The brand must feel:
 
@@ -15,7 +15,7 @@ The brand must feel:
 - practical
 - trustworthy
 
-APNEXIO must not feel:
+Under Ctrl must not feel:
 
 - overly corporate
 - generic
@@ -31,28 +31,28 @@ APNEXIO must not feel:
 
 ### Primary brand name
 
-APNEXIO
+Under Ctrl
 
 ### Descriptor
 
-Digital Hub
+Digital Services
 
 ### Preferred public presentation
 
 The primary wordmark should emphasize:
 
-APNEXIO
+Under Ctrl
 
 The descriptor should appear as a secondary element:
 
-DIGITAL HUB
+DIGITAL SERVICES
 
 Recommended visual hierarchy:
 
-APNEXIO  
-DIGITAL HUB
+Under Ctrl  
+DIGITAL SERVICES
 
-The full name “APNEXIO Digital Hub” may be used in:
+The full name “Under Ctrl Digital Services” may be used in:
 
 - metadata
 - legal text
@@ -61,13 +61,13 @@ The full name “APNEXIO Digital Hub” may be used in:
 - business listings
 - descriptive copy
 
-In the main visual identity, APNEXIO should remain the dominant element.
+In the main visual identity, Under Ctrl should remain the dominant element.
 
 ---
 
 ## 3. Brand Meaning
 
-The name APNEXIO should communicate:
+The name Under Ctrl should communicate:
 
 - connection
 - digital systems
@@ -78,7 +78,7 @@ The name APNEXIO should communicate:
 
 The brand should represent the idea that a modern business does not need disconnected tools and isolated services.
 
-APNEXIO connects:
+Under Ctrl connects:
 
 - websites
 - customer enquiries
@@ -125,11 +125,11 @@ The Greek version does not need to be a literal translation if a more natural ph
 
 ## 6. Positioning
 
-APNEXIO should be positioned as:
+Under Ctrl should be positioned as:
 
 > A premium digital technology studio for small and growing businesses.
 
-APNEXIO combines:
+Under Ctrl combines:
 
 - design
 - technology
@@ -145,7 +145,7 @@ The brand must communicate that it understands both visual presentation and real
 
 ## 7. Brand Personality
 
-The APNEXIO personality should be:
+The Under Ctrl personality should be:
 
 ### Confident
 
@@ -165,7 +165,7 @@ The communication should remain understandable and approachable.
 
 ### Honest
 
-APNEXIO must not claim experience, clients, results, or capabilities that do not yet exist.
+Under Ctrl must not claim experience, clients, results, or capabilities that do not yet exist.
 
 ### Precise
 
@@ -382,19 +382,22 @@ subtle interface details
 15. Logo Direction
 The initial logo direction should prioritize a strong wordmark.
 Recommended approach:
-custom or modified APNEXIO wordmark
+custom or modified Under Ctrl wordmark
 clean geometric construction
 subtle connection-related visual detail
 limited use of gradients
 no overly complex symbol
 must work at small sizes
 Possible visual concepts:
-a connected X
-linked letterforms
 nodes or lines integrated into the wordmark
 a subtle digital bridge
-a modular NEX structure
-a standalone AP monogram for icons
+a standalone monogram for icons
+
+Note: the previous concepts here ("a connected X", "linked letterforms", "a
+modular NEX structure") were specific wordplay on the letters in "APNEXIO"
+and no longer apply after the rename to Under Ctrl. This list has not been
+replaced with new letter-specific ideas for the new name — that needs a
+fresh pass.
 The logo should not rely on animation to remain recognizable.
 16. Logo Variants
 The future brand system should support:
@@ -629,6 +632,6 @@ mobile notification
 connected human characters
 At the beginning of the visual sequence, these elements may appear fragmented.
 As the user scrolls, they become connected and coordinated.
-This represents the APNEXIO promise:
+This represents the Under Ctrl promise:
 Your business, connected.
 ```text

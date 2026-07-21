@@ -1,8 +1,8 @@
-# APNEXIO Digital Hub — Claude Code Instructions
+# Under Ctrl Digital Services — Claude Code Instructions
 
 ## 1. Project Overview
 
-APNEXIO Digital Hub is a production-oriented bilingual digital technology studio website.
+Under Ctrl Digital Services is a production-oriented bilingual digital technology studio website.
 
 The website promotes services including:
 
@@ -14,7 +14,6 @@ The website promotes services including:
 - Google Business support
 - social media content support
 - AI-assisted workflows
-- AI-assisted short-form video editing
 
 The website must feel like a premium technology studio, not a generic digital agency template.
 
@@ -339,7 +338,7 @@ Do not expose database implementation details to the client.
 Do not log sensitive contact-form data unnecessarily.
 Database schema changes must eventually use controlled migrations.
 16. Database Boundaries
-The APNEXIO website database will eventually store only APNEXIO website data, such as:
+The Under Ctrl website database will eventually store only Under Ctrl website data, such as:
 enquiries
 selected services
 consent records
@@ -351,7 +350,7 @@ repositories
 applications
 environments
 databases
-Do not mix demo business data with APNEXIO website data.
+Do not mix demo business data with Under Ctrl website data.
 Do not introduce Prisma or database code until a real feature requires persistence.
 17. Git Rules
 Do not push automatically.
@@ -390,30 +389,42 @@ initial design tokens
 desktop header
 mobile navigation
 responsive hero section
-animated APNEXIO ecosystem
+animated Under Ctrl ecosystem
 reduced-motion global support
+homepage business problems section
+homepage services overview section
+homepage contact section (front-end only, no backend yet)
+standalone Services page (/services)
+standalone Portfolio page (/portfolio, honest empty/coming-soon state, no
+fake projects)
+standalone About us page (/about)
+standalone Contact page (/contact, shares the same ContactForm component as
+the homepage section — front-end only, no backend yet)
+custom 404 page
+all flat routes, not yet under bilingual routing
 product requirements document
 brand direction document
 sitemap document
 Not yet implemented:
-full bilingual routing
-homepage problem section
-transformation section
-service experience
-showcase
-process section
-about section
-contact section
+full bilingual routing (existing pages are flat English-only routes; a
+dedicated migration under /[locale] is planned once real bilingual content
+is ready — see memory/site_routing_architecture.md)
 footer
-contact form backend
+contact form backend (server-side validation, storage, spam protection)
 PostgreSQL
 Prisma
 email notifications
 analytics
 cookie consent
-legal content
+legal content (privacy/cookies/terms pages intentionally not drafted yet —
+a real privacy policy needs to accurately describe real data handling,
+which doesn't exist until the contact form backend + DB are built; writing
+polished-looking legal text now would describe a system that isn't real)
 SEO completion
 deployment
+standalone Portfolio, About us and Contact pages (Portfolio will stay empty
+until there are real projects to show; primary nav still points to the
+homepage sections for these until each page ships)
 20. Definition of Done
 A task is complete only when:
 requirements are understood

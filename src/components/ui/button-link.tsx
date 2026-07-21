@@ -21,7 +21,11 @@ export function ButtonLink({
       : "border border-white/15 bg-white/[0.03] text-[var(--foreground)] hover:border-white/30 hover:bg-white/[0.07]";
 
   return (
-    <Link href={href} className={`${baseClasses} ${variantClasses}`}>
+    <Link
+      href={href}
+      className={`${baseClasses} ${variantClasses}`}
+      style={variant === "primary" ? { color: "#111315" } : undefined}
+    >
       <span>{children}</span>
 
       <ArrowUpRight

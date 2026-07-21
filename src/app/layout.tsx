@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Manrope, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 
@@ -16,11 +16,18 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: {
-    default: "APNEXIO — Digital Hub",
-    template: "%s | APNEXIO",
+    default: "Under Ctrl — Digital Services",
+    template: "%s | Under Ctrl",
   },
   description:
     "Websites, automations, analytics and AI-powered digital solutions designed to work together.",
+  other: {
+    "darkreader-lock": "true",
+  },
+};
+
+export const viewport: Viewport = {
+  colorScheme: "dark",
 };
 
 export default function RootLayout({

@@ -1,4 +1,4 @@
-# APNEXIO Digital Hub — Sitemap
+# Under Ctrl Digital Services — Sitemap
 
 ## 1. Website Structure
 
@@ -23,9 +23,8 @@ Primary navigation:
 
 - Home
 - Services
-- Solutions
-- Interactive Demos
-- About
+- Portfolio
+- About us
 - Contact
 
 Persistent CTA:
@@ -47,21 +46,21 @@ Route:
 
 Purpose:
 
-Introduce APNEXIO and guide visitors toward a project enquiry.
+Introduce Under Ctrl and guide visitors toward a project enquiry.
 
 Sections:
 
 1. Hero
 2. Interactive ecosystem illustration
-3. Business problems
-4. Transformation story
-5. Services overview
-6. Featured solutions
-7. Interactive demos
-8. Process
-9. About
-10. Contact CTA
-11. Footer
+3. Business problems (closes with a "we connect everything" bridge, which
+   covers the transformation-story beat — no separate section for it)
+4. Services overview
+5. Contact
+6. Footer
+
+Portfolio, About us, Process and a deeper Services page all exist as their
+own standalone pages (see below) but are deliberately not duplicated as
+homepage sections — kept for a short, focused homepage flow instead.
 
 ---
 
@@ -84,7 +83,6 @@ Subsections:
 - Google Business
 - Social Media
 - AI Workflows
-- AI Video Editing
 
 Every section should contain:
 
@@ -96,15 +94,43 @@ Every section should contain:
 
 ---
 
-## 5. Solutions
+## 5. Portfolio
 
 Route:
 
-/solutions
+/portfolio
 
 Purpose:
 
-Show practical solutions by business type.
+Show practical solutions by business type, and interactive, production-quality
+demonstrations of what those solutions can look like. This merges what were
+previously two separate ideas (a by-industry "Solutions" page and a separate
+"Interactive Demos" page) into one page, since both serve the same visitor
+goal — seeing what Under Ctrl can build for a business like theirs.
+
+Each entry should explain:
+
+Business problem
+
+↓
+
+Suggested digital ecosystem
+
+↓
+
+Solution / demo features
+
+↓
+
+Expected benefits
+
+↓
+
+Suggested services
+
+↓
+
+CTA (Request Similar Project)
 
 Initial industries:
 
@@ -121,73 +147,24 @@ Initial industries:
 - Retail Shop
 - E-commerce
 
-Each solution page should explain:
+Industries that additionally get a live, interactive, production-quality demo
+(clearly labeled as a demonstration, not a completed client project):
 
-Business problem
+- Beauty
+- Restaurant
+- Gym
+- Medical
+- Accounting
+- Retail
 
-↓
+Each interactive entry should also cover:
 
-Suggested digital ecosystem
-
-↓
-
-Expected benefits
-
-↓
-
-Suggested services
-
-↓
-
-CTA
+Overview → Problem → Solution → Features → Technology → Interactive Demo →
+Related Services → Request Similar Project
 
 ---
 
-## 6. Interactive Demos
-
-Route:
-
-/work
-
-Purpose:
-
-Show interactive production-quality demonstrations.
-
-Every demo should contain:
-
-Overview
-
-Problem
-
-Solution
-
-Features
-
-Technology
-
-Interactive Demo
-
-Related Services
-
-Request Similar Project
-
-Future demo categories:
-
-Beauty
-
-Restaurant
-
-Gym
-
-Medical
-
-Accounting
-
-Retail
-
----
-
-## 7. About
+## 6. About us
 
 Route:
 
@@ -195,7 +172,7 @@ Route:
 
 Purpose:
 
-Explain who APNEXIO is.
+Explain who Under Ctrl is.
 
 Sections:
 
@@ -207,7 +184,7 @@ Principles
 
 Approach
 
-Why APNEXIO
+Why Under Ctrl
 
 Future roadmap
 
@@ -215,7 +192,7 @@ Founder introduction (optional)
 
 ---
 
-## 8. Contact
+## 7. Contact
 
 Route:
 
@@ -243,41 +220,39 @@ FAQ
 
 ---
 
-## 9. Privacy Policy
+## 8. Privacy Policy
 
 /privacy
 
 ---
 
-## 10. Cookie Policy
+## 9. Cookie Policy
 
 /cookies
 
 ---
 
-## 11. Terms
+## 10. Terms
 
 /terms
 
 ---
 
-## 12. 404
+## 11. 404
 
 /not-found
 
 ---
 
-## 13. Footer Navigation
+## 12. Footer Navigation
 
 Company
 
-About
+About us
 
 Services
 
-Solutions
-
-Work
+Portfolio
 
 Contact
 
@@ -301,7 +276,7 @@ Facebook (optional)
 
 ---
 
-## 14. Future Expansion
+## 13. Future Expansion
 
 The architecture should support adding pages without restructuring.
 
@@ -331,15 +306,14 @@ Knowledge Base
 
 ---
 
-## 15. Route Architecture
+## 14. Route Architecture
 
 Example:
 
 /
 ├── el
 │   ├── services
-│   ├── solutions
-│   ├── work
+│   ├── portfolio
 │   ├── about
 │   ├── contact
 │   ├── privacy
@@ -348,8 +322,7 @@ Example:
 │
 └── en
     ├── services
-    ├── solutions
-    ├── work
+    ├── portfolio
     ├── about
     ├── contact
     ├── privacy
@@ -358,7 +331,7 @@ Example:
 
 ---
 
-## 16. Navigation Principles
+## 15. Navigation Principles
 
 Navigation should be:
 
@@ -380,7 +353,7 @@ The primary CTA should always remain visible.
 
 ---
 
-## 17. Conversion Flow
+## 16. Conversion Flow
 
 Visitor
 
@@ -394,11 +367,7 @@ Interested Service
 
 ↓
 
-Solution
-
-↓
-
-Interactive Demo
+Portfolio
 
 ↓
 
