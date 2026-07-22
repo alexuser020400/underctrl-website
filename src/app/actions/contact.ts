@@ -3,7 +3,7 @@
 import { Resend } from "resend";
 
 const CONTACT_EMAIL_TO = "hello@underctrl.gr";
-const CONTACT_EMAIL_FROM = "Under Ctrl Website <enquiries@underctrl.gr>";
+const CONTACT_EMAIL_FROM = "Under Ctrl Website <enquiries@send.underctrl.gr>";
 
 export type ContactResult =
   | { success: true }

@@ -70,7 +70,15 @@ export function ContactSection() {
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--lime)]/12 text-[var(--lime)]">
               <Mail size={18} strokeWidth={1.8} />
             </span>
-            <span>{t("emailPrompt")}</span>
+            <span>
+              {t("emailPrompt")}{" "}
+              <a
+                href="mailto:hello@underctrl.gr"
+                className="font-semibold text-[var(--foreground)] underline decoration-white/20 underline-offset-4 transition-colors hover:text-[var(--lime)] hover:decoration-[var(--lime)]"
+              >
+                hello@underctrl.gr
+              </a>
+            </span>
           </motion.div>
         </div>
 
