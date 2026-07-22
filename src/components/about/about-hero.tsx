@@ -1,8 +1,10 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 
 export function AboutHero() {
+  const t = useTranslations("aboutPage");
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -31,7 +33,7 @@ export function AboutHero() {
           className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--foreground-secondary)]"
         >
           <span className="h-2 w-2 rounded-full bg-[var(--lime)] shadow-[0_0_15px_rgba(201,255,61,0.8)]" />
-          About us
+          {t("badge")}
         </motion.div>
 
         <motion.h1
@@ -43,8 +45,8 @@ export function AboutHero() {
           }}
           className="display-font max-w-2xl text-[clamp(2.5rem,8vw,4.5rem)] font-semibold leading-[0.95] tracking-[-0.045em]"
         >
-          A studio built for businesses that don&apos;t need more tools —
-          <span className="text-[var(--lime)]"> just fewer disconnected ones.</span>
+          {t("headlinePlain")}
+          <span className="text-[var(--lime)]"> {t("headlineAccent")}</span>
         </motion.h1>
 
         <motion.p
@@ -56,9 +58,7 @@ export function AboutHero() {
           }}
           className="mt-6 max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8"
         >
-          Under Ctrl is a premium digital technology studio for small and
-          growing businesses — combining design, technology and practical
-          automation into one connected system.
+          {t("paragraph")}
         </motion.p>
       </div>
     </section>

@@ -1,10 +1,13 @@
 "use client";
 
 import { motion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { ButtonLink } from "@/components/ui/button-link";
 import { HeroEcosystem } from "@/components/home/hero-ecosystem";
 
 export function HeroSection() {
+  const t = useTranslations("home.hero");
+
   return (
     <section className="relative isolate min-h-screen overflow-hidden pt-24 sm:pt-32">
       <div
@@ -26,7 +29,7 @@ export function HeroSection() {
             className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--foreground-secondary)]"
           >
             <span className="h-2 w-2 rounded-full bg-[var(--lime)] shadow-[0_0_15px_rgba(201,255,61,0.8)]" />
-            Websites, automation and AI — for growing businesses
+            {t("badge")}
           </motion.div>
 
           <motion.h1
@@ -39,9 +42,9 @@ export function HeroSection() {
             }}
             className="display-font max-w-3xl text-[clamp(3.25rem,15vw,7.8rem)] font-semibold leading-[0.88] tracking-[-0.07em] sm:text-[clamp(4.5rem,9vw,7.8rem)] lg:text-[clamp(4.8rem,7.3vw,7.4rem)]"
           >
-            Your business,
+            {t("headlineLine1")}
             <span className="relative mt-2 block text-[var(--lime)]">
-              connected.
+              {t("headlineLine2")}
               <span
                 aria-hidden="true"
                 className="absolute bottom-[0.06em] left-0 h-px w-[92%] bg-gradient-to-r from-[var(--lime)] via-[var(--cyan)] to-transparent opacity-70"
@@ -59,9 +62,7 @@ export function HeroSection() {
             }}
             className="mt-7 max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:mt-8 sm:text-lg sm:leading-8"
           >
-            Websites, automations, analytics and AI-powered workflows designed
-            to work together—so your business becomes simpler to manage and
-            easier to grow.
+            {t("paragraph")}
           </motion.p>
 
           <motion.div
@@ -74,9 +75,9 @@ export function HeroSection() {
             }}
             className="mt-9 flex flex-col gap-3 sm:flex-row"
           >
-            <ButtonLink href="/contact">Start your project</ButtonLink>
+            <ButtonLink href="/contact">{t("startButton")}</ButtonLink>
             <ButtonLink href="/services" variant="secondary">
-              Explore solutions
+              {t("exploreButton")}
             </ButtonLink>
           </motion.div>
 
@@ -86,11 +87,13 @@ export function HeroSection() {
             transition={{ delay: 0.7, duration: 0.8 }}
             className="mt-12 flex flex-wrap items-center gap-x-7 gap-y-3 text-xs font-semibold uppercase tracking-[0.12em] text-[var(--foreground-muted)]"
           >
-            <span>Web experiences</span>
+            <span>{t("tagWeb")}</span>
             <span className="h-1 w-1 rounded-full bg-white/25" />
-            <span>Automation</span>
+            <span>{t("tagAutomation")}</span>
             <span className="h-1 w-1 rounded-full bg-white/25" />
-            <span>Data & AI</span>
+            <span>{t("tagSocial")}</span>
+            <span className="h-1 w-1 rounded-full bg-white/25" />
+            <span>{t("tagData")}</span>
           </motion.div>
         </div>
 

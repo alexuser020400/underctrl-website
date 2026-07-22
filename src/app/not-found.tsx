@@ -1,41 +1,46 @@
-import type { Metadata } from "next";
-import { SiteHeader } from "@/components/layout/site-header";
-import { ButtonLink } from "@/components/ui/button-link";
+import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Page not found",
-};
-
-export default function NotFound() {
+export default function RootNotFound() {
   return (
-    <>
-      <SiteHeader />
-
-      <main>
-        <section className="relative isolate flex min-h-screen items-center overflow-hidden pt-24 sm:pt-32">
-          <div
-            aria-hidden="true"
-            className="grid-background pointer-events-none absolute inset-0 -z-10"
-          />
-
-          <div className="site-container">
-            <p className="display-font text-[var(--lime)] text-6xl font-semibold sm:text-8xl">
-              404
-            </p>
-            <h1 className="display-font mt-4 max-w-xl text-3xl font-semibold tracking-[-0.03em] sm:text-5xl">
-              This page doesn&apos;t exist.
-            </h1>
-            <p className="mt-5 max-w-md text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8">
-              The link might be broken, or the page may have moved. Let&apos;s
-              get you back on track.
-            </p>
-
-            <div className="mt-9">
-              <ButtonLink href="/">Back to homepage</ButtonLink>
-            </div>
-          </div>
-        </section>
-      </main>
-    </>
+    <html lang="el">
+      <body
+        style={{
+          margin: 0,
+          minHeight: "100vh",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          background: "#16191c",
+          color: "#f3f4f1",
+          fontFamily: "system-ui, sans-serif",
+          textAlign: "center",
+          padding: "2rem",
+        }}
+      >
+        <div>
+          <p style={{ color: "#c9ff3d", fontSize: "4rem", fontWeight: 600, margin: 0 }}>
+            404
+          </p>
+          <h1 style={{ fontSize: "1.5rem", fontWeight: 600, margin: "1rem 0" }}>
+            Αυτή η σελίδα δεν υπάρχει. / This page doesn&apos;t exist.
+          </h1>
+          <Link
+            href="/el"
+            style={{
+              display: "inline-block",
+              marginTop: "1rem",
+              padding: "0.75rem 1.5rem",
+              borderRadius: "9999px",
+              background: "#c9ff3d",
+              color: "#16191c",
+              fontWeight: 600,
+              textDecoration: "none",
+            }}
+          >
+            Αρχική / Home
+          </Link>
+        </div>
+      </body>
+    </html>
   );
 }

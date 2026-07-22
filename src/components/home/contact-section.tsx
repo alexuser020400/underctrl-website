@@ -2,11 +2,13 @@
 
 import { motion, useReducedMotion, type Transition } from "motion/react";
 import { Mail } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { ContactForm } from "@/components/contact/contact-form";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 export function ContactSection() {
+  const t = useTranslations("home.contact");
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -45,7 +47,7 @@ export function ContactSection() {
             transition={fadeUpTransition()}
             className="display-font max-w-md text-4xl font-semibold leading-tight tracking-[-0.045em] sm:text-6xl"
           >
-            Let&apos;s talk about your business.
+            {t("headline")}
           </motion.h2>
 
           <motion.p
@@ -55,9 +57,7 @@ export function ContactSection() {
             transition={fadeUpTransition(0.08)}
             className="mt-6 max-w-md text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8"
           >
-            Tell us what&apos;s slowing your business down. We read every
-            enquiry ourselves and reply with practical next steps, not a
-            sales pitch.
+            {t("paragraph")}
           </motion.p>
 
           <motion.div
@@ -70,7 +70,7 @@ export function ContactSection() {
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--lime)]/12 text-[var(--lime)]">
               <Mail size={18} strokeWidth={1.8} />
             </span>
-            <span>Prefer email? Reach us directly and we&apos;ll take it from there.</span>
+            <span>{t("emailPrompt")}</span>
           </motion.div>
         </div>
 

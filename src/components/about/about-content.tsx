@@ -1,29 +1,15 @@
 "use client";
 
 import { motion, useReducedMotion, type Transition } from "motion/react";
+import { useTranslations } from "next-intl";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-const principles = [
-  {
-    title: "Useful before impressive",
-    body: "Every visual or technical feature must serve a purpose.",
-  },
-  {
-    title: "Clear before complex",
-    body: "You should understand the value before noticing the technology.",
-  },
-  {
-    title: "Connected by design",
-    body: "Services, content and tools should feel like parts of one system.",
-  },
-  {
-    title: "Honest by default",
-    body: "No fake work, fake claims or misleading presentation — ever.",
-  },
-];
+type Principle = { title: string; body: string };
 
 export function AboutContent() {
+  const t = useTranslations("aboutPage");
+  const principles = t.raw("principles.items") as Principle[];
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -52,16 +38,13 @@ export function AboutContent() {
           className="max-w-2xl"
         >
           <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--lime)]">
-            Mission
+            {t("mission.label")}
           </p>
           <h2 className="display-font mt-3 text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">
-            Help small and growing businesses build stronger digital
-            experiences.
+            {t("mission.heading")}
           </h2>
           <p className="mt-5 text-[0.95rem] leading-7 text-[var(--foreground-secondary)] sm:text-base sm:leading-8">
-            We help small businesses improve their online presence, automate
-            repetitive work, and create better digital customer experiences —
-            without needing to become technical experts themselves.
+            {t("mission.body")}
           </p>
         </motion.div>
 
@@ -72,10 +55,10 @@ export function AboutContent() {
           transition={fadeUpTransition()}
         >
           <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--cyan)]">
-            Principles
+            {t("principles.label")}
           </p>
           <h2 className="display-font mt-3 max-w-2xl text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">
-            What guides every decision we make.
+            {t("principles.heading")}
           </h2>
 
           <div className="mt-10 flex flex-col divide-y divide-white/[0.08] border-t border-white/[0.08]">

@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { motion, useReducedMotion, type Transition } from "motion/react";
+import { useTranslations } from "next-intl";
 import {
   BarChart3,
   CalendarDays,
@@ -24,43 +25,43 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 const row1Chips = [
   {
     icon: MessageCircle,
-    label: "Instagram",
+    labelKey: "instagram",
     className: "left-[0%] top-[2%] rotate-[-4deg]",
   },
   {
     icon: MessageSquareText,
-    label: "WhatsApp",
+    labelKey: "whatsapp",
     className: "right-[0%] top-[24%] rotate-[3deg]",
   },
   {
     icon: MessagesSquare,
-    label: "Messenger",
+    labelKey: "messenger",
     className: "left-[4%] bottom-[22%] rotate-[4deg]",
   },
   {
     icon: Mail,
-    label: "Email",
+    labelKey: "email",
     className: "right-[2%] bottom-[0%] rotate-[-3deg]",
   },
-];
+] as const;
 
 const row2Chips = [
   {
     icon: PhoneCall,
-    label: "Phone calls",
-    className: "left-[0%] top-[0%] rotate-[-4deg]",
+    labelKey: "phoneCalls",
+    className: "left-[0%] top-[2%] rotate-[-4deg]",
   },
   {
     icon: NotebookPen,
-    label: "Notebook",
-    className: "left-[32%] top-[36%] rotate-[3deg]",
+    labelKey: "notebook",
+    className: "right-[0%] top-[34%] rotate-[3deg]",
   },
   {
     icon: FileSpreadsheet,
-    label: "Spreadsheet",
-    className: "left-[6%] bottom-[2%] rotate-[-3deg]",
+    labelKey: "spreadsheet",
+    className: "left-[4%] bottom-[4%] rotate-[-3deg]",
   },
-];
+] as const;
 
 const closingSatellites = [
   { icon: Mail, className: "left-[8%] top-[10%]" },
@@ -85,6 +86,7 @@ function getIsDesktopServerSnapshot() {
 }
 
 export function BusinessProblemsSection() {
+  const t = useTranslations("home.problems");
   const prefersReducedMotion = useReducedMotion();
   const isDesktop = useSyncExternalStore(
     subscribeToDesktopQuery,
@@ -160,7 +162,7 @@ export function BusinessProblemsSection() {
             transition={fadeUpTransition()}
             className="display-font max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.045em] sm:text-6xl"
           >
-            Running a business shouldn&apos;t feel chaotic.
+            {t("headline")}
           </motion.h2>
 
           <motion.p
@@ -170,8 +172,7 @@ export function BusinessProblemsSection() {
             transition={fadeUpTransition(0.08)}
             className="mt-6 max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8"
           >
-            Every unanswered message, missed booking and duplicated entry is
-            time your business isn&apos;t spending on customers.
+            {t("paragraph")}
           </motion.p>
         </div>
 
@@ -189,12 +190,10 @@ export function BusinessProblemsSection() {
                 01
               </span>
               <h3 className="display-font mt-4 text-2xl font-semibold tracking-[-0.03em] sm:mt-5 sm:text-3xl">
-                Messages everywhere, replies nowhere.
+                {t("row1.heading")}
               </h3>
               <p className="mt-4 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)] sm:text-base sm:leading-8">
-                Customers reach out on Instagram, WhatsApp, Messenger and
-                email. The more places they can find you, the easier it is to
-                miss one.
+                {t("row1.body")}
               </p>
             </motion.div>
 
@@ -206,23 +205,23 @@ export function BusinessProblemsSection() {
               transition={fadeUpTransition(0.1, 0.7)}
               className="relative mx-auto h-[210px] w-full max-w-[320px] sm:h-[240px] sm:max-w-[380px] lg:mx-0 lg:h-[280px] lg:max-w-none lg:flex-1"
             >
-              {row1Chips.map(({ icon: Icon, label, className }, index) => {
+              {row1Chips.map(({ icon: Icon, labelKey, className }, index) => {
                 const motionProps = chipMotion(index);
 
                 return (
                   <motion.div
-                    key={label}
+                    key={labelKey}
                     initial={motionProps.initial}
                     whileInView={motionProps.whileInView}
                     viewport={{ once: true, amount: 0.4 }}
                     transition={motionProps.transition}
-                    className={`absolute flex min-w-[128px] items-center gap-3 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-3.5 py-3 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
+                    className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
                   >
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
-                      <Icon size={18} strokeWidth={1.8} />
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
+                      <Icon size={16} strokeWidth={1.8} className="sm:h-[18px] sm:w-[18px]" />
                     </span>
-                    <span className="text-sm font-semibold text-[var(--foreground)]">
-                      {label}
+                    <span className="text-xs font-semibold text-[var(--foreground)] sm:text-sm">
+                      {t(`row1.${labelKey}`)}
                     </span>
                   </motion.div>
                 );
@@ -243,12 +242,10 @@ export function BusinessProblemsSection() {
                 02
               </span>
               <h3 className="display-font mt-4 text-2xl font-semibold tracking-[-0.03em] sm:mt-5 sm:text-3xl">
-                Appointments live in calls, notebooks and spreadsheets.
+                {t("row2.heading")}
               </h3>
               <p className="mt-4 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)] sm:text-base sm:leading-8">
-                A missed call becomes a missed booking. A forgotten note
-                becomes a no-show — and reminders that should happen
-                automatically, don&apos;t.
+                {t("row2.body")}
               </p>
             </motion.div>
 
@@ -260,23 +257,23 @@ export function BusinessProblemsSection() {
               transition={fadeUpTransition(0.1, 0.7)}
               className="relative mx-auto h-[210px] w-full max-w-[320px] sm:h-[240px] sm:max-w-[380px] lg:mx-0 lg:h-[280px] lg:max-w-none lg:flex-1"
             >
-              {row2Chips.map(({ icon: Icon, label, className }, index) => {
+              {row2Chips.map(({ icon: Icon, labelKey, className }, index) => {
                 const motionProps = chipMotion(index);
 
                 return (
                   <motion.div
-                    key={label}
+                    key={labelKey}
                     initial={motionProps.initial}
                     whileInView={motionProps.whileInView}
                     viewport={{ once: true, amount: 0.4 }}
                     transition={motionProps.transition}
-                    className={`absolute flex min-w-[128px] items-center gap-3 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-3.5 py-3 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
+                    className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
                   >
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
-                      <Icon size={18} strokeWidth={1.8} />
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
+                      <Icon size={16} strokeWidth={1.8} className="sm:h-[18px] sm:w-[18px]" />
                     </span>
-                    <span className="text-sm font-semibold text-[var(--foreground)]">
-                      {label}
+                    <span className="text-xs font-semibold text-[var(--foreground)] sm:text-sm">
+                      {t(`row2.${labelKey}`)}
                     </span>
                   </motion.div>
                 );
@@ -309,7 +306,7 @@ export function BusinessProblemsSection() {
                   <CalendarX size={18} strokeWidth={1.8} />
                 </span>
                 <span className="text-sm font-semibold text-[var(--foreground)]">
-                  Missed booking
+                  {t("row2.missedBooking")}
                 </span>
               </motion.div>
             </motion.div>
@@ -328,12 +325,10 @@ export function BusinessProblemsSection() {
                 03
               </span>
               <h3 className="display-font mt-4 text-2xl font-semibold tracking-[-0.03em] sm:mt-5 sm:text-3xl">
-                Time spent copying information, not growing the business.
+                {t("row3.heading")}
               </h3>
               <p className="mt-4 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)] sm:text-base sm:leading-8">
-                Every booking, enquiry and update gets entered twice — once
-                where it happened, once where it&apos;s supposed to be
-                tracked.
+                {t("row3.body")}
               </p>
             </motion.div>
 
@@ -350,7 +345,7 @@ export function BusinessProblemsSection() {
                   <FileSpreadsheet size={18} strokeWidth={1.8} />
                 </span>
                 <span className="text-sm font-semibold text-[var(--foreground)]">
-                  Old records
+                  {t("row3.oldRecords")}
                 </span>
               </div>
 
@@ -379,7 +374,7 @@ export function BusinessProblemsSection() {
                   <LayoutDashboard size={18} strokeWidth={1.8} />
                 </span>
                 <span className="text-sm font-semibold text-[var(--foreground)]">
-                  Your systems
+                  {t("row3.yourSystems")}
                 </span>
               </div>
 
@@ -528,7 +523,11 @@ export function BusinessProblemsSection() {
             transition={fadeUpTransition(0.65)}
             className="display-font mt-8 text-4xl font-semibold tracking-[-0.03em] sm:text-5xl"
           >
-            We <span className="text-[var(--lime)]">connect</span> everything.
+            {t("closing.headingPlain")}
+            <span className="text-[var(--lime)]">
+              {t("closing.headingAccent")}
+            </span>
+            {t("closing.headingSuffix")}
           </motion.h3>
 
           <motion.p
@@ -538,8 +537,7 @@ export function BusinessProblemsSection() {
             transition={fadeUpTransition(0.72)}
             className="mx-auto mt-4 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)] sm:text-base"
           >
-            Every channel, booking and update flowing into one connected
-            system.
+            {t("closing.paragraph")}
           </motion.p>
         </motion.div>
       </div>

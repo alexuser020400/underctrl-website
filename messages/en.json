@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "title": "Under Ctrl — Digital Services",
+    "description": "Websites, automations, analytics and AI-powered digital solutions designed to work together."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About us",
+    "contact": "Contact",
+    "startProject": "Start a project",
+    "startYourProject": "Start your project",
+    "changeLanguage": "Change language"
+  },
+  "footer": {
+    "tagline": "Designed to connect. Built to grow.",
+    "company": "Company",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "home": {
+    "hero": {
+      "badge": "Websites, social media, automation & AI — for growing businesses",
+      "headlineLine1": "Your business,",
+      "headlineLine2": "connected.",
+      "paragraph": "Websites, social media, automations and AI-powered workflows designed to work together—so your business becomes simpler to manage and easier to grow.",
+      "startButton": "Start your project",
+      "exploreButton": "Explore solutions",
+      "tagWeb": "Web experiences",
+      "tagAutomation": "Automation",
+      "tagSocial": "Social Media & Marketing",
+      "tagData": "Data & AI"
+    },
+    "ecosystem": {
+      "ariaLabel": "Under Ctrl connects website, booking, AI assistant, analytics, social media and Google Business into one connected system",
+      "hubSubtitle": "One Connected System",
+      "website": "Website",
+      "booking": "Booking",
+      "aiAssistant": "AI Assistant",
+      "analytics": "Analytics",
+      "googleBusiness": "Google Business",
+      "social": "Social Media"
+    },
+    "problems": {
+      "headline": "Running a business shouldn't feel chaotic.",
+      "paragraph": "Every unanswered message, missed booking and duplicated entry is time your business isn't spending on customers.",
+      "row1": {
+        "heading": "Messages everywhere, replies nowhere.",
+        "body": "Customers reach out on Instagram, WhatsApp, Messenger and email. The more places they can find you, the easier it is to miss one.",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger",
+        "email": "Email"
+      },
+      "row2": {
+        "heading": "Appointments live in calls, notebooks and spreadsheets.",
+        "body": "A missed call becomes a missed booking. A forgotten note becomes a no-show — and reminders that should happen automatically, don't.",
+        "phoneCalls": "Phone calls",
+        "notebook": "Notebook",
+        "spreadsheet": "Spreadsheet",
+        "missedBooking": "Missed booking"
+      },
+      "row3": {
+        "heading": "Time spent copying information, not growing the business.",
+        "body": "Every booking, enquiry and update gets entered twice — once where it happened, once where it's supposed to be tracked.",
+        "oldRecords": "Old records",
+        "yourSystems": "Your systems"
+      },
+      "closing": {
+        "headingPlain": "We ",
+        "headingAccent": "connect",
+        "headingSuffix": " everything.",
+        "paragraph": "Every channel, booking and update flowing into one connected system."
+      }
+    },
+    "services": {
+      "headline": "One connected system for everything your business runs on.",
+      "paragraph": "From your website to bookings, marketing and reporting — each service is built to work with the others, not around them.",
+      "seeAll": "See all services",
+      "items": {
+        "websites": {
+          "title": "Websites & Landing Pages",
+          "outcome": "A professional online presence that builds trust and turns visitors into enquiries."
+        },
+        "booking": {
+          "title": "Online Booking",
+          "outcome": "Customers can book without repeated calls or messages."
+        },
+        "automations": {
+          "title": "Business Automations",
+          "outcome": "Less repetitive work and faster customer response."
+        },
+        "analytics": {
+          "title": "Analytics & Reporting",
+          "outcome": "Clearer understanding of what works and where improvements are needed."
+        },
+        "googleBusiness": {
+          "title": "Google Business & Local",
+          "outcome": "More nearby customers can find and trust the business."
+        },
+        "social": {
+          "title": "Social Media & Digital Marketing",
+          "outcome": "A more consistent, professional presence across social media and marketing campaigns."
+        },
+        "ai": {
+          "title": "AI-Assisted Workflows",
+          "outcome": "AI is used only where it saves time or improves customer experience."
+        }
+      }
+    },
+    "contact": {
+      "headline": "Let's talk about your business.",
+      "paragraph": "Tell us what's slowing your business down. We read every enquiry ourselves and reply with practical next steps, not a sales pitch.",
+      "emailPrompt": "Prefer email? Reach us directly and we'll take it from there."
+    }
+  },
+  "contactForm": {
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@business.com",
+    "business": "Business name",
+    "optional": "(optional)",
+    "businessPlaceholder": "Your business name",
+    "preferredContact": "Preferred contact method",
+    "phone": "Phone",
+    "message": "Tell us about your business",
+    "messagePlaceholder": "What are you hoping to solve or improve?",
+    "consent": "I'm okay with Under Ctrl contacting me back about this enquiry.",
+    "send": "Send message",
+    "sending": "Sending…",
+    "successTitle": "Thanks — we'll be in touch.",
+    "successBody": "Your message has been noted. We read every enquiry personally and will get back to you soon.",
+    "errorRequired": "Please fill in your name, email and a short message.",
+    "errorEmail": "Please enter a valid email address.",
+    "errorConsent": "Please confirm you're okay with us contacting you back.",
+    "errorGeneric": "Something went wrong sending your message. Please email us directly at hello@underctrl.gr."
+  },
+  "servicesPage": {
+    "badge": "Our services",
+    "cyclingWords": [
+      "connect.",
+      "automate.",
+      "grow."
+    ],
+    "headline": "Services built to help your business",
+    "paragraph": "Seven practical services, each solving a specific problem — from a missing website to fragmented tools. Explained in plain business terms, not jargon.",
+    "theProblem": "The problem",
+    "forExample": "For example:",
+    "askAboutThis": "Ask about this",
+    "items": {
+      "websites": {
+        "title": "Websites & Landing Pages",
+        "problem": "Outdated or missing websites make it hard to earn trust or generate enquiries online.",
+        "body": "We build business websites, landing pages and service pages with contact and enquiry forms, booking integrations and Google Maps built in, plus basic SEO setup from day one.",
+        "example": "A landing page with a booking button and directions built in."
+      },
+      "booking": {
+        "title": "Online Booking & Custom Web Solutions",
+        "problem": "Appointments managed through calls and messages lead to missed bookings and back-and-forth.",
+        "body": "Custom booking flows handle service selection, staff and time-slot availability, confirmation emails, rescheduling and cancellation, plus simple customer management and admin dashboards.",
+        "example": "A customer books a haircut online, gets a confirmation email, and a reminder the day before."
+      },
+      "automations": {
+        "title": "Business Automations",
+        "problem": "Repetitive manual work slows everything else down.",
+        "body": "We automate form confirmations, appointment reminders, lead storage, enquiry routing, recurring reports and follow-up workflows, so routine tasks happen without anyone doing them by hand.",
+        "example": "A new enquiry is saved automatically and the right person is notified straight away."
+      },
+      "analytics": {
+        "title": "Analytics & Reporting",
+        "problem": "Without clear analytics, it's hard to know what's actually working.",
+        "body": "Simple dashboards and recurring reports cover website traffic, lead sources, conversion tracking, service interest and campaign performance — in plain language, not raw data.",
+        "example": "A short monthly report showing where new customers are coming from."
+      },
+      "googleBusiness": {
+        "title": "Google Business & Local Presence",
+        "problem": "Low visibility on Google and Google Maps means nearby customers can't find the business.",
+        "body": "We set up and maintain the Google Business Profile — hours, services, images, website links — alongside a simple review strategy to build local trust.",
+        "example": "A complete profile with hours, photos and a request-a-review flow."
+      },
+      "social": {
+        "title": "Social Media & Digital Marketing",
+        "problem": "Inconsistent social media activity makes a business look inactive or unreliable.",
+        "body": "Content planning, post concepts, captions and short-form videos, plus simple promotional campaigns when needed — with scheduling support and simple performance reporting.",
+        "example": "A monthly content plan with ready-to-post captions, templates and a simple promotional campaign."
+      },
+      "ai": {
+        "title": "AI-Assisted Workflows",
+        "problem": "AI and automation can feel confusing, or like they add complexity instead of removing it.",
+        "body": "We use AI only where it saves real time — FAQ assistants, review analysis, enquiry classification, lead summaries and smart recommendations.",
+        "example": "Incoming enquiries are tagged by topic and urgency before a human replies."
+      }
+    },
+    "cta": {
+      "heading": "Not sure which service you need?",
+      "paragraph": "Tell us what's slowing your business down and we'll point you to the right place to start.",
+      "button": "Start a project"
+    }
+  },
+  "portfolioPage": {
+    "badge": "Portfolio",
+    "description": "Under Ctrl's portfolio — real client work and interactive demos will appear here as they're delivered."
+  },
+  "aboutPage": {
+    "badge": "About us",
+    "headlinePlain": "A studio built for businesses that don't need more tools —",
+    "headlineAccent": "just fewer disconnected ones.",
+    "paragraph": "Under Ctrl is a premium digital technology studio for small and growing businesses — combining design, technology and practical automation into one connected system.",
+    "mission": {
+      "label": "Mission",
+      "heading": "Help small and growing businesses build stronger digital experiences.",
+      "body": "We help small businesses improve their online presence, automate repetitive work, and create better digital customer experiences — without needing to become technical experts themselves."
+    },
+    "principles": {
+      "label": "Principles",
+      "heading": "What guides every decision we make.",
+      "items": [
+        {
+          "title": "Useful before impressive",
+          "body": "Every visual or technical feature must serve a purpose."
+        },
+        {
+          "title": "Clear before complex",
+          "body": "You should understand the value before noticing the technology."
+        },
+        {
+          "title": "Connected by design",
+          "body": "Services, content and tools should feel like parts of one system."
+        }
+      ]
+    }
+  },
+  "contactPage": {
+    "badge": "Contact",
+    "headline": "Let's talk about your business.",
+    "paragraph": "Tell us what's slowing things down. We read every enquiry ourselves and reply with practical next steps, not a sales pitch.",
+    "faqHeading": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "What information do you need from me?",
+        "answer": "Just your name, email and a short description of what you need — everything else in the form is optional."
+      },
+      {
+        "question": "Do you work with businesses outside Greece?",
+        "answer": "Yes — we work primarily with Greek businesses, but also with international small businesses."
+      },
+      {
+        "question": "How quickly will you reply?",
+        "answer": "We read every enquiry personally and reply as soon as we can — there's no automated queue."
+      },
+      {
+        "question": "What happens after I submit the form?",
+        "answer": "We'll get in touch using your preferred contact method to understand your business and suggest practical next steps."
+      }
+    ]
+  },
+  "notFound": {
+    "heading": "This page doesn't exist.",
+    "paragraph": "The link might be broken, or the page may have moved. Let's get you back on track.",
+    "button": "Back to homepage"
+  },
+  "privacyPage": {
+    "badge": "Privacy Policy",
+    "heading": "We're finalizing this page.",
+    "paragraph": "Our full privacy policy will appear here once it accurately reflects how enquiries are stored and processed. In the meantime, if you have any questions about how we handle your information, reach out directly and we'll answer honestly.",
+    "button": "Contact us"
+  }
+}

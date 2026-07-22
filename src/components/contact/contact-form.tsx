@@ -2,6 +2,8 @@
 
 import { useId, useState, type FormEvent } from "react";
 import { CheckCircle2 } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { sendContactEmail } from "@/app/actions/contact";
 
 const inputClasses =
   "w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-[0.95rem] text-[var(--foreground)] placeholder:text-[var(--foreground-muted)] transition-colors focus-visible:border-[var(--lime)]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)]/40";
@@ -10,12 +12,15 @@ const labelClasses =
   "mb-2 block text-sm font-medium text-[var(--foreground-secondary)]";
 
 export function ContactForm() {
-  const [status, setStatus] = useState<"idle" | "error" | "success">("idle");
+  const t = useTranslations("contactForm");
+  const [status, setStatus] = useState<
+    "idle" | "submitting" | "error" | "success"
+  >("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const formHeadingId = useId();
   const consentId = useId();
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
     const data = new FormData(event.currentTarget);
@@ -26,23 +31,31 @@ export function ContactForm() {
 
     if (!name || !email || !message) {
       setStatus("error");
-      setErrorMessage("Please fill in your name, email and a short message.");
+      setErrorMessage(t("errorRequired"));
       return;
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       setStatus("error");
-      setErrorMessage("Please enter a valid email address.");
+      setErrorMessage(t("errorEmail"));
       return;
     }
 
     if (!consent) {
       setStatus("error");
-      setErrorMessage("Please confirm you're okay with us contacting you back.");
+      setErrorMessage(t("errorConsent"));
       return;
     }
 
-    setStatus("success");
+    setStatus("submitting");
+    const result = await sendContactEmail(data);
+
+    if (result.success) {
+      setStatus("success");
+    } else {
+      setStatus("error");
+      setErrorMessage(t("errorGeneric"));
+    }
   }
 
   return (
@@ -57,11 +70,10 @@ export function ContactForm() {
             <CheckCircle2 size={28} strokeWidth={1.8} />
           </span>
           <h3 className="display-font mt-6 text-2xl font-semibold tracking-[-0.02em]">
-            Thanks — we&apos;ll be in touch.
+            {t("successTitle")}
           </h3>
           <p className="mt-3 max-w-sm text-[0.95rem] leading-7 text-[var(--foreground-secondary)]">
-            Your message has been noted. We read every enquiry personally
-            and will get back to you soon.
+            {t("successBody")}
           </p>
         </div>
       ) : (
@@ -72,13 +84,22 @@ export function ContactForm() {
           className="flex flex-col gap-5"
         >
           <h3 id={formHeadingId} className="sr-only">
-            Send us a message
+            {t("send")}
           </h3>
+
+          <input
+            type="text"
+            name="company-website"
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            className="absolute left-[-9999px] h-0 w-0 opacity-0"
+          />
 
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="contact-name" className={labelClasses}>
-                Name
+                {t("name")}
               </label>
               <input
                 id="contact-name"
@@ -87,13 +108,13 @@ export function ContactForm() {
                 autoComplete="name"
                 required
                 className={inputClasses}
-                placeholder="Your name"
+                placeholder={t("namePlaceholder")}
               />
             </div>
 
             <div>
               <label htmlFor="contact-email" className={labelClasses}>
-                Email
+                {t("email")}
               </label>
               <input
                 id="contact-email"
@@ -102,16 +123,16 @@ export function ContactForm() {
                 autoComplete="email"
                 required
                 className={inputClasses}
-                placeholder="you@business.com"
+                placeholder={t("emailPlaceholder")}
               />
             </div>
           </div>
 
           <div>
             <label htmlFor="contact-business" className={labelClasses}>
-              Business name{" "}
+              {t("business")}{" "}
               <span className="text-[var(--foreground-muted)]">
-                (optional)
+                {t("optional")}
               </span>
             </label>
             <input
@@ -120,12 +141,12 @@ export function ContactForm() {
               type="text"
               autoComplete="organization"
               className={inputClasses}
-              placeholder="Your business name"
+              placeholder={t("businessPlaceholder")}
             />
           </div>
 
           <fieldset>
-            <legend className={labelClasses}>Preferred contact method</legend>
+            <legend className={labelClasses}>{t("preferredContact")}</legend>
             <div className="flex gap-6 text-sm text-[var(--foreground-secondary)]">
               <label className="flex min-h-11 items-center gap-2">
                 <input
@@ -135,7 +156,7 @@ export function ContactForm() {
                   defaultChecked
                   className="h-4 w-4 accent-[var(--lime)]"
                 />
-                Email
+                {t("email")}
               </label>
               <label className="flex min-h-11 items-center gap-2">
                 <input
@@ -144,14 +165,14 @@ export function ContactForm() {
                   value="phone"
                   className="h-4 w-4 accent-[var(--lime)]"
                 />
-                Phone
+                {t("phone")}
               </label>
             </div>
           </fieldset>
 
           <div>
             <label htmlFor="contact-message" className={labelClasses}>
-              Tell us about your business
+              {t("message")}
             </label>
             <textarea
               id="contact-message"
@@ -159,7 +180,7 @@ export function ContactForm() {
               rows={4}
               required
               className={`${inputClasses} resize-none`}
-              placeholder="What are you hoping to solve or improve?"
+              placeholder={t("messagePlaceholder")}
             />
           </div>
 
@@ -171,8 +192,7 @@ export function ContactForm() {
               required
               className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--lime)]"
             />
-            I&apos;m okay with Under Ctrl contacting me back about this
-            enquiry.
+            {t("consent")}
           </label>
 
           {status === "error" && (
@@ -183,10 +203,11 @@ export function ContactForm() {
 
           <button
             type="submit"
-            className="mt-2 inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--lime)] px-6 py-3 text-sm font-semibold transition duration-300 hover:scale-[1.02] hover:bg-[#d5ff68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--surface)]"
+            disabled={status === "submitting"}
+            className="mt-2 inline-flex min-h-12 items-center justify-center rounded-full bg-[var(--lime)] px-6 py-3 text-sm font-semibold transition duration-300 hover:scale-[1.02] hover:bg-[#d5ff68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--surface)] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:scale-100"
             style={{ color: "#111315" }}
           >
-            Send message
+            {status === "submitting" ? t("sending") : t("send")}
           </button>
         </form>
       )}

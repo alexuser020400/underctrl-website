@@ -393,38 +393,42 @@ animated Under Ctrl ecosystem
 reduced-motion global support
 homepage business problems section
 homepage services overview section
-homepage contact section (front-end only, no backend yet)
+homepage contact section
 standalone Services page (/services)
 standalone Portfolio page (/portfolio, honest empty/coming-soon state, no
 fake projects)
 standalone About us page (/about)
 standalone Contact page (/contact, shares the same ContactForm component as
-the homepage section — front-end only, no backend yet)
-custom 404 page
-all flat routes, not yet under bilingual routing
+the homepage section)
+contact form backend (Resend email integration, server-side validation,
+honeypot spam protection — see src/app/actions/contact.ts; needs a real
+RESEND_API_KEY set as an env var to actually send, see .env.example)
+custom 404 pages (locale-aware inside each locale, plus a bilingual
+root-level fallback for unmatched deep paths)
+full bilingual routing — Greek (default) and English, via next-intl,
+always-prefixed /el and /en routes (see memory/site_routing_architecture.md
+for the Next.js 16 "proxy.ts not middleware.ts" gotcha and other details)
+real language switcher with flags in header/mobile nav
+site footer (logo, nav links, real contact details, copyright, Privacy
+Policy link) wired sitewide via the root locale layout
 product requirements document
 brand direction document
 sitemap document
 Not yet implemented:
-full bilingual routing (existing pages are flat English-only routes; a
-dedicated migration under /[locale] is planned once real bilingual content
-is ready — see memory/site_routing_architecture.md)
-footer
-contact form backend (server-side validation, storage, spam protection)
+database-backed persistence of enquiries — contact form currently only
+emails via Resend, does not store submissions anywhere
 PostgreSQL
 Prisma
-email notifications
 analytics
-cookie consent
+cookie consent (no tracking cookies exist yet to need consent for)
 legal content (privacy/cookies/terms pages intentionally not drafted yet —
 a real privacy policy needs to accurately describe real data handling,
-which doesn't exist until the contact form backend + DB are built; writing
+which doesn't exist until DB-backed storage is built; writing
 polished-looking legal text now would describe a system that isn't real)
 SEO completion
 deployment
-standalone Portfolio, About us and Contact pages (Portfolio will stay empty
-until there are real projects to show; primary nav still points to the
-homepage sections for these until each page ships)
+native-speaker review of the Greek translations (AI-drafted, natural
+adaptation attempted, but not yet reviewed by a native speaker)
 20. Definition of Done
 A task is complete only when:
 requirements are understood

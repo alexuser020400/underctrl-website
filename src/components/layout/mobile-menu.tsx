@@ -1,20 +1,23 @@
 "use client";
 
-import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-
-const navigation = [
-  { label: "Home", href: "/" },
-  { label: "Services", href: "/services" },
-  { label: "Portfolio", href: "/portfolio" },
-  { label: "About us", href: "/about" },
-  { label: "Contact", href: "/contact" },
-];
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { LanguageSwitcher } from "@/components/layout/language-switcher";
 
 export function MobileMenu() {
+  const t = useTranslations("nav");
   const [isOpen, setIsOpen] = useState(false);
+
+  const navigation = [
+    { label: t("home"), href: "/" },
+    { label: t("services"), href: "/services" },
+    { label: t("portfolio"), href: "/portfolio" },
+    { label: t("about"), href: "/about" },
+    { label: t("contact"), href: "/contact" },
+  ];
 
   useEffect(() => {
     document.body.style.overflow = isOpen ? "hidden" : "";
@@ -99,18 +102,12 @@ export function MobileMenu() {
                   style={{ color: "#111315" }}
                   className="flex min-h-14 w-full items-center justify-center rounded-full bg-[var(--lime)] px-6 font-semibold text-[#111315] transition-transform active:scale-[0.98]"
                 >
-                  Start your project
+                  {t("startYourProject")}
                 </Link>
 
                 <div className="mt-6 flex items-center justify-between text-sm text-[var(--foreground-secondary)]">
                   <span>Under Ctrl Digital Services</span>
-
-                  <button
-                    type="button"
-                    className="min-h-11 rounded-full px-3 font-semibold tracking-[0.12em]"
-                  >
-                    EN / EL
-                  </button>
+                  <LanguageSwitcher className="min-h-11" />
                 </div>
               </div>
             </motion.nav>

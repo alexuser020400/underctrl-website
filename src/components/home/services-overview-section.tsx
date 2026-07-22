@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { motion, useReducedMotion, type Transition } from "motion/react";
+import { useTranslations } from "next-intl";
 import {
   ArrowUpRight,
   BarChart3,
@@ -16,48 +17,17 @@ import {
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const services = [
-  {
-    icon: Globe2,
-    title: "Websites & Landing Pages",
-    outcome:
-      "A professional online presence that builds trust and turns visitors into enquiries.",
-    span: true,
-  },
-  {
-    icon: CalendarDays,
-    title: "Online Booking",
-    outcome: "Customers can book without repeated calls or messages.",
-  },
-  {
-    icon: Zap,
-    title: "Business Automations",
-    outcome: "Less repetitive work and faster customer response.",
-  },
-  {
-    icon: BarChart3,
-    title: "Analytics & Reporting",
-    outcome:
-      "Clearer understanding of what works and where improvements are needed.",
-  },
-  {
-    icon: MapPin,
-    title: "Google Business & Local",
-    outcome: "More nearby customers can find and trust the business.",
-  },
-  {
-    icon: Share2,
-    title: "Social Media Content",
-    outcome: "A more consistent and professional social media presence.",
-  },
-  {
-    icon: Bot,
-    title: "AI-Assisted Workflows",
-    outcome:
-      "AI is used only where it saves time or improves customer experience.",
-  },
-];
+  { icon: Globe2, key: "websites", span: true },
+  { icon: CalendarDays, key: "booking", span: false },
+  { icon: Zap, key: "automations", span: false },
+  { icon: BarChart3, key: "analytics", span: false },
+  { icon: MapPin, key: "googleBusiness", span: false },
+  { icon: Share2, key: "social", span: false },
+  { icon: Bot, key: "ai", span: false },
+] as const;
 
 export function ServicesOverviewSection() {
+  const t = useTranslations("home.services");
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -96,7 +66,7 @@ export function ServicesOverviewSection() {
             transition={fadeUpTransition()}
             className="display-font max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.045em] sm:text-6xl"
           >
-            One connected system for everything your business runs on.
+            {t("headline")}
           </motion.h2>
 
           <motion.p
@@ -106,18 +76,17 @@ export function ServicesOverviewSection() {
             transition={fadeUpTransition(0.08)}
             className="mt-6 max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8"
           >
-            From your website to bookings, marketing and reporting — each
-            service is built to work with the others, not around them.
+            {t("paragraph")}
           </motion.p>
         </div>
 
         <div className="mt-16 grid grid-cols-1 gap-5 sm:mt-20 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
-          {services.map(({ icon: Icon, title, outcome, span }, index) => {
+          {services.map(({ icon: Icon, key, span }, index) => {
             const accent = index % 2 === 0 ? "cyan" : "lime";
 
             return (
               <motion.div
-                key={title}
+                key={key}
                 initial={fadeUpInitial}
                 whileInView={fadeUpInView}
                 viewport={{ once: true, amount: 0.3 }}
@@ -153,11 +122,11 @@ export function ServicesOverviewSection() {
                 </motion.span>
 
                 <h3 className="display-font mt-5 text-xl font-semibold tracking-[-0.02em] sm:text-2xl">
-                  {title}
+                  {t(`items.${key}.title`)}
                 </h3>
 
                 <p className="mt-3 max-w-sm text-[0.95rem] leading-7 text-[var(--foreground-secondary)]">
-                  {outcome}
+                  {t(`items.${key}.outcome`)}
                 </p>
               </motion.div>
             );
@@ -175,7 +144,7 @@ export function ServicesOverviewSection() {
             href="/services"
             className="group inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--foreground)] transition-colors hover:text-[var(--lime)]"
           >
-            See all services
+            {t("seeAll")}
             <ArrowUpRight
               aria-hidden="true"
               size={16}

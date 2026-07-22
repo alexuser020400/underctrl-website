@@ -2,20 +2,23 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { ButtonLink } from "@/components/ui/button-link";
 import { MobileMenu } from "@/components/layout/mobile-menu";
-
-const navigation = [
-  { label: "Home", href: "/" },
-  { label: "Services", href: "/services" },
-  { label: "Portfolio", href: "/portfolio" },
-  { label: "About us", href: "/about" },
-  { label: "Contact", href: "/contact" },
-];
+import { LanguageSwitcher } from "@/components/layout/language-switcher";
 
 export function SiteHeader() {
+  const t = useTranslations("nav");
   const [isScrolled, setIsScrolled] = useState(false);
+
+  const navigation = [
+    { label: t("home"), href: "/" },
+    { label: t("services"), href: "/services" },
+    { label: t("portfolio"), href: "/portfolio" },
+    { label: t("about"), href: "/about" },
+    { label: t("contact"), href: "/contact" },
+  ];
 
   useEffect(() => {
     function handleScroll() {
@@ -77,16 +80,10 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <button
-            type="button"
-            aria-label="Change language"
-            className="hidden min-h-11 rounded-full px-3 text-xs font-semibold tracking-[0.12em] text-[var(--foreground-secondary)] transition-colors hover:text-white sm:inline-flex sm:items-center"
-          >
-            EN / EL
-          </button>
+          <LanguageSwitcher className="hidden min-h-11 sm:inline-flex sm:items-center" />
 
           <div className="hidden sm:block">
-            <ButtonLink href="/contact">Start a project</ButtonLink>
+            <ButtonLink href="/contact">{t("startProject")}</ButtonLink>
           </div>
 
           <MobileMenu />

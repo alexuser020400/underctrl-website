@@ -2,10 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-
-const cyclingWords = ["connect.", "automate.", "grow."];
+import { useTranslations } from "next-intl";
 
 export function ServicesHero() {
+  const t = useTranslations("servicesPage");
+  const cyclingWords = t.raw("cyclingWords") as string[];
   const prefersReducedMotion = useReducedMotion();
   const [index, setIndex] = useState(0);
 
@@ -17,7 +18,7 @@ export function ServicesHero() {
     }, 2200);
 
     return () => clearInterval(interval);
-  }, [prefersReducedMotion]);
+  }, [prefersReducedMotion, cyclingWords.length]);
 
   return (
     <section className="relative isolate overflow-hidden pt-32 pb-20 sm:pt-40 sm:pb-28">
@@ -43,7 +44,7 @@ export function ServicesHero() {
           className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--foreground-secondary)]"
         >
           <span className="h-2 w-2 rounded-full bg-[var(--lime)] shadow-[0_0_15px_rgba(201,255,61,0.8)]" />
-          Our services
+          {t("badge")}
         </motion.div>
 
         <motion.h1
@@ -52,7 +53,7 @@ export function ServicesHero() {
           transition={{ duration: 0.8, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
           className="display-font max-w-3xl text-[clamp(2.75rem,10vw,5.5rem)] font-semibold leading-[0.95] tracking-[-0.045em]"
         >
-          Services built to help your business
+          {t("headline")}
           <span className="mt-1 block h-[1.1em] text-[var(--lime)]">
             {prefersReducedMotion ? (
               cyclingWords[0]
@@ -79,9 +80,7 @@ export function ServicesHero() {
           transition={{ duration: 0.7, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
           className="mt-8 max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8"
         >
-          Seven practical services, each solving a specific problem — from a
-          missing website to fragmented tools. Explained in plain business
-          terms, not jargon.
+          {t("paragraph")}
         </motion.p>
       </div>
     </section>

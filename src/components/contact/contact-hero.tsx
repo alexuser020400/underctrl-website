@@ -1,8 +1,10 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 
 export function ContactHero() {
+  const t = useTranslations("contactPage");
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -31,7 +33,7 @@ export function ContactHero() {
           className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--foreground-secondary)]"
         >
           <span className="h-2 w-2 rounded-full bg-[var(--lime)] shadow-[0_0_15px_rgba(201,255,61,0.8)]" />
-          Contact
+          {t("badge")}
         </motion.div>
 
         <motion.h1
@@ -43,7 +45,7 @@ export function ContactHero() {
           }}
           className="display-font max-w-2xl text-[clamp(2.5rem,8vw,4.5rem)] font-semibold leading-[0.95] tracking-[-0.045em]"
         >
-          Let&apos;s talk about your business.
+          {t("headline")}
         </motion.h1>
 
         <motion.p
@@ -55,8 +57,7 @@ export function ContactHero() {
           }}
           className="mt-6 max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8"
         >
-          Tell us what&apos;s slowing things down. We read every enquiry
-          ourselves and reply with practical next steps, not a sales pitch.
+          {t("paragraph")}
         </motion.p>
       </div>
     </section>

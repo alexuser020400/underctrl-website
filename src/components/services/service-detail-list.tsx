@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { motion, useReducedMotion, type Transition } from "motion/react";
 import {
   ArrowUpRight,
@@ -12,71 +12,23 @@ import {
   Share2,
   Zap,
 } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { ButtonLink } from "@/components/ui/button-link";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const services = [
-  {
-    icon: Globe2,
-    title: "Websites & Landing Pages",
-    problem:
-      "Outdated or missing websites make it hard to earn trust or generate enquiries online.",
-    body: "We build business websites, landing pages and service pages with contact and enquiry forms, booking integrations and Google Maps built in, plus basic SEO setup from day one.",
-    example: "A landing page with a booking button and directions built in.",
-  },
-  {
-    icon: CalendarDays,
-    title: "Online Booking & Custom Web Solutions",
-    problem:
-      "Appointments managed through calls and messages lead to missed bookings and back-and-forth.",
-    body: "Custom booking flows handle service selection, staff and time-slot availability, confirmation emails, rescheduling and cancellation, plus simple customer management and admin dashboards.",
-    example:
-      "A customer books a haircut online, gets a confirmation email, and a reminder the day before.",
-  },
-  {
-    icon: Zap,
-    title: "Business Automations",
-    problem: "Repetitive manual work slows everything else down.",
-    body: "We automate form confirmations, appointment reminders, lead storage, enquiry routing, recurring reports and follow-up workflows, so routine tasks happen without anyone doing them by hand.",
-    example:
-      "A new enquiry is saved automatically and the right person is notified straight away.",
-  },
-  {
-    icon: BarChart3,
-    title: "Analytics & Reporting",
-    problem:
-      "Without clear analytics, it's hard to know what's actually working.",
-    body: "Simple dashboards and recurring reports cover website traffic, lead sources, conversion tracking, service interest and campaign performance — in plain language, not raw data.",
-    example: "A short monthly report showing where new customers are coming from.",
-  },
-  {
-    icon: MapPin,
-    title: "Google Business & Local Presence",
-    problem:
-      "Low visibility on Google and Google Maps means nearby customers can't find the business.",
-    body: "We set up and maintain the Google Business Profile — hours, services, images, website links — alongside a simple review strategy to build local trust.",
-    example: "A complete profile with hours, photos and a request-a-review flow.",
-  },
-  {
-    icon: Share2,
-    title: "Social Media Content Support",
-    problem:
-      "Inconsistent social media activity makes a business look inactive or unreliable.",
-    body: "Content planning, post concepts, captions, reusable templates and short-form videos, with scheduling support and simple performance reporting.",
-    example: "A monthly content plan with ready-to-post captions and templates.",
-  },
-  {
-    icon: Bot,
-    title: "AI-Assisted Workflows",
-    problem:
-      "AI and automation can feel confusing, or like they add complexity instead of removing it.",
-    body: "We use AI only where it saves real time — FAQ assistants, review analysis, enquiry classification, lead summaries and smart recommendations.",
-    example: "Incoming enquiries are tagged by topic and urgency before a human replies.",
-  },
-];
+  { icon: Globe2, key: "websites" },
+  { icon: CalendarDays, key: "booking" },
+  { icon: Zap, key: "automations" },
+  { icon: BarChart3, key: "analytics" },
+  { icon: MapPin, key: "googleBusiness" },
+  { icon: Share2, key: "social" },
+  { icon: Bot, key: "ai" },
+] as const;
 
 export function ServiceDetailList() {
+  const t = useTranslations("servicesPage");
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -100,13 +52,13 @@ export function ServiceDetailList() {
       className="relative isolate overflow-hidden py-8 sm:py-12"
     >
       <div className="site-container flex flex-col gap-20 sm:gap-28 lg:gap-32">
-        {services.map(({ icon: Icon, title, problem, body, example }, index) => {
+        {services.map(({ icon: Icon, key }, index) => {
           const reversed = index % 2 === 1;
           const accent = index % 2 === 0 ? "lime" : "cyan";
 
           return (
             <div
-              key={title}
+              key={key}
               className={`flex flex-col gap-10 lg:flex-row lg:items-center lg:gap-16 ${
                 reversed ? "lg:flex-row-reverse" : ""
               }`}
@@ -129,29 +81,29 @@ export function ServiceDetailList() {
                       : "text-[var(--cyan)]"
                   }`}
                 >
-                  The problem
+                  {t("theProblem")}
                 </p>
                 <p className="mt-2 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)]">
-                  {problem}
+                  {t(`items.${key}.problem`)}
                 </p>
 
                 <h2 className="display-font mt-5 text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">
-                  {title}
+                  {t(`items.${key}.title`)}
                 </h2>
 
                 <p className="mt-4 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)] sm:text-base sm:leading-8">
-                  {body}
+                  {t(`items.${key}.body`)}
                 </p>
 
                 <p className="mt-4 max-w-md text-sm italic leading-7 text-[var(--foreground-muted)]">
-                  For example: {example}
+                  {t("forExample")} {t(`items.${key}.example`)}
                 </p>
 
                 <Link
                   href="/contact"
                   className="group mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--foreground)] transition-colors hover:text-[var(--lime)]"
                 >
-                  Ask about this
+                  {t("askAboutThis")}
                   <ArrowUpRight
                     aria-hidden="true"
                     size={16}
@@ -202,14 +154,13 @@ export function ServiceDetailList() {
           className="rounded-3xl border border-white/10 bg-[var(--surface-elevated)] px-6 py-14 text-center shadow-[0_40px_100px_rgba(0,0,0,0.4)] sm:px-12 sm:py-16"
         >
           <h2 className="display-font text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">
-            Not sure which service you need?
+            {t("cta.heading")}
           </h2>
           <p className="mx-auto mt-4 max-w-md text-[0.95rem] leading-7 text-[var(--foreground-secondary)]">
-            Tell us what&apos;s slowing your business down and we&apos;ll
-            point you to the right place to start.
+            {t("cta.paragraph")}
           </p>
           <div className="mt-8 flex justify-center">
-            <ButtonLink href="/contact">Start a project</ButtonLink>
+            <ButtonLink href="/contact">{t("cta.button")}</ButtonLink>
           </div>
         </motion.div>
       </div>

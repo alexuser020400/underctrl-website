@@ -1,34 +1,16 @@
 "use client";
 
 import { motion, useReducedMotion, type Transition } from "motion/react";
+import { useTranslations } from "next-intl";
 import { ContactForm } from "@/components/contact/contact-form";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-const faqs = [
-  {
-    question: "What information do you need from me?",
-    answer:
-      "Just your name, email and a short description of what you need — everything else in the form is optional.",
-  },
-  {
-    question: "Do you work with businesses outside Greece?",
-    answer:
-      "Yes — we work primarily with Greek businesses, but also with international small businesses.",
-  },
-  {
-    question: "How quickly will you reply?",
-    answer:
-      "We read every enquiry personally and reply as soon as we can — there's no automated queue.",
-  },
-  {
-    question: "What happens after I submit the form?",
-    answer:
-      "We'll get in touch using your preferred contact method to understand your business and suggest practical next steps.",
-  },
-];
+type Faq = { question: string; answer: string };
 
 export function ContactPageBody() {
+  const t = useTranslations("contactPage");
+  const faqs = t.raw("faqs") as Faq[];
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
@@ -56,7 +38,7 @@ export function ContactPageBody() {
           transition={fadeUpTransition()}
         >
           <h2 className="display-font text-2xl font-semibold tracking-[-0.03em] sm:text-3xl">
-            Frequently asked questions
+            {t("faqHeading")}
           </h2>
 
           <dl className="mt-8 flex flex-col gap-7">
