@@ -56,10 +56,12 @@ export function ContactPageBody() {
         </motion.div>
 
         <motion.div
+          id="contact-form"
           initial={fadeUpInitial}
           whileInView={fadeUpInView}
           viewport={{ once: true, amount: 0.3 }}
           transition={fadeUpTransition(0.1, 0.7)}
+          className="scroll-mt-28 sm:scroll-mt-32"
         >
           <ContactForm />
         </motion.div>

@@ -7,6 +7,7 @@ import { hasLocale } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { FloatingContactButton } from "@/components/layout/floating-contact-button";
 import "../globals.css";
 
 const manrope = Manrope({
@@ -72,6 +73,7 @@ export default async function LocaleLayout({
           <SiteHeader />
           {children}
           <SiteFooter />
+          <FloatingContactButton />
         </NextIntlClientProvider>
       </body>
     </html>

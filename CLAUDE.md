@@ -392,9 +392,17 @@ responsive hero section
 animated Under Ctrl ecosystem
 reduced-motion global support
 homepage business problems section
+homepage scroll-driven laptop showcase section (custom CSS/SVG/Motion
+laptop illustration, no 3D libraries, reduced-motion shows a static open
+laptop instead of the scroll animation — see
+src/components/home/laptop-showcase/)
 homepage services overview section
 homepage contact section
-standalone Services page (/services)
+standalone Services page (/services), with a shared custom-built visual
+system (glass-panel chrome + one distinct HTML/CSS/SVG/Motion scene per
+service, no stock/AI/raster imagery) — see
+src/components/services/service-visual.tsx and
+src/components/services/visuals/
 standalone Portfolio page (/portfolio, honest empty/coming-soon state, no
 fake projects)
 standalone About us page (/about)
@@ -410,7 +418,11 @@ always-prefixed /el and /en routes (see memory/site_routing_architecture.md
 for the Next.js 16 "proxy.ts not middleware.ts" gotcha and other details)
 real language switcher with flags in header/mobile nav
 site footer (logo, nav links, real contact details, copyright, Privacy
-Policy link) wired sitewide via the root locale layout
+Policy link, "made with" credit line) wired sitewide via the root locale
+layout
+sitewide floating "Start a project" button (fixed bottom-center, hidden on
+/contact and once the footer scrolls into view) — see
+src/components/layout/floating-contact-button.tsx
 product requirements document
 brand direction document
 sitemap document

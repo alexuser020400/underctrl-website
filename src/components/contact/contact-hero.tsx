@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
+import { ArrowDown } from "lucide-react";
 
 export function ContactHero() {
   const t = useTranslations("contactPage");
@@ -59,6 +60,41 @@ export function ContactHero() {
         >
           {t("paragraph")}
         </motion.p>
+
+        <motion.div
+          initial={fadeUpInitial}
+          animate={fadeUpInView}
+          transition={{
+            duration: prefersReducedMotion ? 0.3 : 0.7,
+            delay: prefersReducedMotion ? 0 : 0.24,
+          }}
+          className="mt-9"
+        >
+          <a
+            href="#contact-form"
+            className="group inline-flex min-h-14 items-center justify-center gap-2.5 rounded-full bg-[var(--lime)] px-8 py-3.5 text-base font-semibold transition duration-300 hover:scale-[1.03] hover:bg-[#d5ff68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--background)]"
+            style={{ color: "#111315" }}
+          >
+            {t("jumpToFormButton")}
+            <motion.span
+              animate={
+                prefersReducedMotion ? undefined : { y: [0, 4, 0] }
+              }
+              transition={
+                prefersReducedMotion
+                  ? undefined
+                  : { duration: 1.6, repeat: Infinity, ease: "easeInOut" }
+              }
+              className="flex"
+            >
+              <ArrowDown
+                aria-hidden="true"
+                size={20}
+                strokeWidth={2.2}
+              />
+            </motion.span>
+          </a>
+        </motion.div>
       </div>
     </section>
   );

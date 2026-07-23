@@ -2,29 +2,21 @@
 
 import { Link } from "@/i18n/navigation";
 import { motion, useReducedMotion, type Transition } from "motion/react";
-import {
-  ArrowUpRight,
-  BarChart3,
-  Bot,
-  CalendarDays,
-  Globe2,
-  MapPin,
-  Share2,
-  Zap,
-} from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ButtonLink } from "@/components/ui/button-link";
+import { ServiceVisual } from "@/components/services/service-visual";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const services = [
-  { icon: Globe2, key: "websites" },
-  { icon: CalendarDays, key: "booking" },
-  { icon: Zap, key: "automations" },
-  { icon: BarChart3, key: "analytics" },
-  { icon: MapPin, key: "googleBusiness" },
-  { icon: Share2, key: "social" },
-  { icon: Bot, key: "ai" },
+  { key: "websites" },
+  { key: "booking" },
+  { key: "automations" },
+  { key: "analytics" },
+  { key: "googleBusiness" },
+  { key: "social" },
+  { key: "ai" },
 ] as const;
 
 export function ServiceDetailList() {
@@ -52,7 +44,7 @@ export function ServiceDetailList() {
       className="relative isolate overflow-hidden py-8 sm:py-12"
     >
       <div className="site-container flex flex-col gap-20 sm:gap-28 lg:gap-32">
-        {services.map(({ icon: Icon, key }, index) => {
+        {services.map(({ key }, index) => {
           const reversed = index % 2 === 1;
           const accent = index % 2 === 0 ? "lime" : "cyan";
 
@@ -118,29 +110,9 @@ export function ServiceDetailList() {
                 whileInView={fadeUpInView}
                 viewport={{ once: true, amount: 0.4 }}
                 transition={fadeUpTransition(0.1, 0.7)}
-                className="relative mx-auto flex h-[200px] w-full max-w-[320px] items-center justify-center rounded-3xl border border-white/10 bg-[#1e2226]/80 sm:h-[240px] sm:max-w-[380px] lg:mx-0 lg:h-[280px] lg:max-w-none lg:flex-1"
+                className="relative mx-auto h-[200px] w-full max-w-[320px] sm:h-[240px] sm:max-w-[380px] lg:mx-0 lg:h-[280px] lg:max-w-none lg:flex-1"
               >
-                <motion.div
-                  animate={
-                    prefersReducedMotion ? undefined : { y: [0, -8, 0] }
-                  }
-                  transition={
-                    prefersReducedMotion
-                      ? undefined
-                      : {
-                          duration: 5,
-                          repeat: Infinity,
-                          ease: "easeInOut",
-                        }
-                  }
-                  className={`flex h-20 w-20 items-center justify-center rounded-2xl sm:h-24 sm:w-24 ${
-                    accent === "lime"
-                      ? "bg-[var(--lime)]/12 text-[var(--lime)]"
-                      : "bg-[var(--cyan)]/12 text-[var(--cyan)]"
-                  }`}
-                >
-                  <Icon size={36} strokeWidth={1.6} />
-                </motion.div>
+                <ServiceVisual variant={key} accent={accent} />
               </motion.div>
             </div>
           );

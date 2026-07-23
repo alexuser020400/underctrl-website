@@ -30,7 +30,7 @@ export function ContactSection() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="relative isolate overflow-hidden py-24 sm:py-32"
+      className="relative isolate scroll-mt-24 overflow-hidden py-24 sm:scroll-mt-28 sm:py-32"
     >
       <div
         aria-hidden="true"

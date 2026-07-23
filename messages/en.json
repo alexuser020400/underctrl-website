@@ -18,7 +18,8 @@
     "company": "Company",
     "contact": "Contact",
     "rights": "All rights reserved.",
-    "privacyPolicy": "Privacy Policy"
+    "privacyPolicy": "Privacy Policy",
+    "madeWith": "Made with ❤ by Under Ctrl"
   },
   "home": {
     "hero": {
@@ -74,6 +75,19 @@
         "headingSuffix": " everything.",
         "paragraph": "Every channel, booking and update flowing into one connected system."
       }
+    },
+    "laptopShowcase": {
+      "srDescription": "An illustration of the Under Ctrl dashboard, bringing your website, bookings, AI assistant, analytics, social media and Google Business profile into one connected view.",
+      "liveLabel": "Live",
+      "title": "Everything under control.",
+      "automationLabel": "Automation",
+      "statusWebsite": "Live",
+      "statusAi": "Active",
+      "statusBooking": "Synced",
+      "statusSocial": "Scheduled",
+      "statusGoogleBusiness": "Connected",
+      "statusAutomation": "Running",
+      "statusAnalytics": "Trending up"
     },
     "services": {
       "headline": "One connected system for everything your business runs on.",
@@ -198,6 +212,18 @@
       "heading": "Not sure which service you need?",
       "paragraph": "Tell us what's slowing your business down and we'll point you to the right place to start.",
       "button": "Start a project"
+    },
+    "visuals": {
+      "aiAutoSorted": "Auto-sorted",
+      "aiTagUrgent": "Urgent",
+      "aiTagGeneral": "General",
+      "aiTagBilling": "Billing",
+      "marketingTrend": "Reach trending up",
+      "analyticsVisits": "Visits",
+      "analyticsEnquiries": "Enquiries",
+      "analyticsLeads": "Leads",
+      "analyticsLive": "Live",
+      "localOpenNow": "Open now"
     }
   },
   "portfolioPage": {
@@ -237,6 +263,7 @@
     "badge": "Contact",
     "headline": "Let's talk about your business.",
     "paragraph": "Tell us what's slowing things down. We read every enquiry ourselves and reply with practical next steps, not a sales pitch.",
+    "jumpToFormButton": "Send us a message",
     "faqHeading": "Frequently asked questions",
     "faqs": [
       {

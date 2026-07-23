@@ -18,7 +18,8 @@
     "company": "Εταιρεία",
     "contact": "Επικοινωνία",
     "rights": "Με επιφύλαξη παντός δικαιώματος.",
-    "privacyPolicy": "Πολιτική Απορρήτου"
+    "privacyPolicy": "Πολιτική Απορρήτου",
+    "madeWith": "Φτιαγμένο με ❤ από την Under Ctrl"
   },
   "home": {
     "hero": {
@@ -74,6 +75,19 @@
         "headingSuffix": " τα πάντα.",
         "paragraph": "Όλα τα κανάλια, όλα τα ραντεβού, όλες οι ενημερώσεις — σε ένα ενιαίο σύστημα που τα συνδέει όλα."
       }
+    },
+    "laptopShowcase": {
+      "srDescription": "Απεικόνιση του dashboard της Under Ctrl, όπου η ιστοσελίδα, οι κρατήσεις, ο βοηθός AI, τα στατιστικά, τα social media και το προφίλ Google Business συνδέονται σε μία ενιαία εικόνα.",
+      "liveLabel": "Ζωντανά",
+      "title": "Όλα υπό έλεγχο.",
+      "automationLabel": "Αυτοματισμοί",
+      "statusWebsite": "Ενεργή",
+      "statusAi": "Ενεργός",
+      "statusBooking": "Συγχρονισμένο",
+      "statusSocial": "Προγραμματισμένο",
+      "statusGoogleBusiness": "Συνδεδεμένο",
+      "statusAutomation": "Σε λειτουργία",
+      "statusAnalytics": "Ανοδική τάση"
     },
     "services": {
       "headline": "Ένα σύστημα, όλα όσα χρειάζεται η επιχείρησή σου.",
@@ -198,6 +212,18 @@
       "heading": "Δεν είσαι σίγουρος ποια υπηρεσία χρειάζεσαι;",
       "paragraph": "Πες μας τι σε δυσκολεύει και θα σου δείξουμε από πού να ξεκινήσεις.",
       "button": "Ξεκίνα μαζί μας"
+    },
+    "visuals": {
+      "aiAutoSorted": "Αυτόματη ταξινόμηση",
+      "aiTagUrgent": "Επείγον",
+      "aiTagGeneral": "Γενικό",
+      "aiTagBilling": "Χρέωση",
+      "marketingTrend": "Ανοδική εμβέλεια",
+      "analyticsVisits": "Επισκέψεις",
+      "analyticsEnquiries": "Ερωτήματα",
+      "analyticsLeads": "Υποψήφιοι",
+      "analyticsLive": "Ζωντανά",
+      "localOpenNow": "Ανοιχτά τώρα"
     }
   },
   "portfolioPage": {
@@ -237,6 +263,7 @@
     "badge": "Επικοινωνία",
     "headline": "Ας μιλήσουμε για την επιχείρησή σου.",
     "paragraph": "Πες μας τι σε δυσκολεύει στην επιχείρησή σου. Διαβάζουμε κάθε μήνυμα εμείς οι ίδιοι και σου προτείνουμε πρακτικά επόμενα βήματα — όχι μια παρουσίαση πωλήσεων.",
+    "jumpToFormButton": "Στείλε μας μήνυμα",
     "faqHeading": "Συχνές ερωτήσεις",
     "faqs": [
       {

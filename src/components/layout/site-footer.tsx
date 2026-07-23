@@ -17,7 +17,10 @@ export async function SiteFooter() {
   ];
 
   return (
-    <footer className="border-t border-white/10 bg-[var(--surface)]">
+    <footer
+      id="site-footer"
+      className="border-t border-white/10 bg-[var(--surface)]"
+    >
       <div className="site-container py-16 sm:py-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           <div className="lg:col-span-2">
@@ -111,6 +114,10 @@ export async function SiteFooter() {
             {tf("privacyPolicy")}
           </Link>
         </div>
+
+        <p className="mt-6 text-center text-xs text-[var(--foreground-muted)]">
+          {tf("madeWith")}
+        </p>
       </div>
     </footer>
   );
