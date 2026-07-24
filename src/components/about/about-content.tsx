@@ -28,7 +28,7 @@ export function AboutContent() {
   }
 
   return (
-    <section className="relative isolate overflow-hidden py-8 pb-24 sm:py-12 sm:pb-32">
+    <section className="relative z-10 isolate overflow-hidden bg-[var(--background)] py-8 pb-24 sm:py-12 sm:pb-32">
       <div className="site-container flex flex-col gap-20 sm:gap-24">
         <motion.div
           initial={fadeUpInitial}

@@ -19,7 +19,7 @@ export async function SiteFooter() {
   return (
     <footer
       id="site-footer"
-      className="border-t border-white/10 bg-[var(--surface)]"
+      className="relative z-10 border-t border-white/10 bg-[var(--surface)]"
     >
       <div className="site-container py-16 sm:py-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
