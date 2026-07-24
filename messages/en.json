@@ -1,7 +1,8 @@
 {
   "metadata": {
     "title": "Under Ctrl — Digital Services",
-    "description": "Websites, automations, analytics and AI-powered digital solutions designed to work together."
+    "description": "Websites, automations, analytics and AI-powered digital solutions designed to work together.",
+    "keywords": "website design, web development, online booking systems, business automation, Google Business Profile, social media management, digital presence, digital services"
   },
   "nav": {
     "home": "Home",
@@ -280,6 +281,11 @@
     "heading": "This page doesn't exist.",
     "paragraph": "The link might be broken, or the page may have moved. Let's get you back on track.",
     "button": "Back to homepage"
+  },
+  "errorPage": {
+    "heading": "Something went wrong.",
+    "paragraph": "An unexpected error occurred. Try again, or email us at hello@underctrl.gr if it keeps happening.",
+    "button": "Try again"
   },
   "privacyPage": {
     "badge": "Privacy Policy",

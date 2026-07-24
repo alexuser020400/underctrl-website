@@ -43,6 +43,9 @@ export async function generateMetadata({
       template: "%s | Under Ctrl",
     },
     description: t("description"),
+    keywords: t("keywords")
+      .split(",")
+      .map((keyword) => keyword.trim()),
     alternates: buildAlternates(locale, "/"),
     openGraph: {
       title: t("title"),
@@ -51,18 +54,48 @@ export async function generateMetadata({
       siteName: "Under Ctrl",
       locale: ogLocale,
       type: "website",
-      images: [{ url: "/logo-full.png", width: 855, height: 483, alt: "Under Ctrl" }],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: t("title"),
       description: t("description"),
-      images: ["/logo-full.png"],
     },
     other: {
       "darkreader-lock": "true",
     },
   };
+}
+
+function OrganizationJsonLd({ locale }: { locale: string }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: "Under Ctrl Digital Services",
+        url: SITE_URL,
+        logo: `${SITE_URL}/logo-full.png`,
+        email: "hello@underctrl.gr",
+        telephone: "+30 698 038 1771",
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: "Under Ctrl",
+        url: `${SITE_URL}/${locale}`,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        inLanguage: locale,
+      },
+    ],
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
+  );
 }
 
 export const viewport: Viewport = {
@@ -88,6 +121,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale}>
       <body className={`${manrope.variable} ${spaceGrotesk.variable}`}>
+        <OrganizationJsonLd locale={locale} />
         <NextIntlClientProvider messages={messages}>
           <SiteHeader />
           {children}
