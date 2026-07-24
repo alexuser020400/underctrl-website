@@ -87,10 +87,6 @@ export function ServiceDetailList() {
                   {t(`items.${key}.body`)}
                 </p>
 
-                <p className="mt-4 max-w-md text-sm italic leading-7 text-[var(--foreground-muted)]">
-                  {t("forExample")} {t(`items.${key}.example`)}
-                </p>
-
                 <Link
                   href="/contact"
                   className="group mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--foreground)] transition-colors hover:text-[var(--lime)]"

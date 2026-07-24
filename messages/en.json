@@ -23,7 +23,7 @@
   },
   "home": {
     "hero": {
-      "badge": "Websites, social media, automation & AI — for growing businesses",
+      "badge": "We strengthen your business's digital presence",
       "headlineLine1": "Your business,",
       "headlineLine2": "connected.",
       "paragraph": "Websites, social media, automations and AI-powered workflows designed to work together—so your business becomes simpler to manage and easier to grow.",
@@ -162,50 +162,42 @@
     "headline": "Services built to help your business",
     "paragraph": "Seven practical services, each solving a specific problem — from a missing website to fragmented tools. Explained in plain business terms, not jargon.",
     "theProblem": "The problem",
-    "forExample": "For example:",
     "askAboutThis": "Ask about this",
     "items": {
       "websites": {
         "title": "Websites & Landing Pages",
         "problem": "Outdated or missing websites make it hard to earn trust or generate enquiries online.",
-        "body": "We build business websites, landing pages and service pages with contact and enquiry forms, booking integrations and Google Maps built in, plus basic SEO setup from day one.",
-        "example": "A landing page with a booking button and directions built in."
+        "body": "We build business websites, landing pages and service pages with contact and enquiry forms, booking integrations and Google Maps built in, plus basic SEO setup from day one."
       },
       "booking": {
         "title": "Online Booking & Custom Web Solutions",
         "problem": "Appointments managed through calls and messages lead to missed bookings and back-and-forth.",
-        "body": "Custom booking flows handle service selection, staff and time-slot availability, confirmation emails, rescheduling and cancellation, plus simple customer management and admin dashboards.",
-        "example": "A customer books a haircut online, gets a confirmation email, and a reminder the day before."
+        "body": "Custom booking flows handle service selection, staff and time-slot availability, confirmation emails, rescheduling and cancellation, plus simple customer management and admin dashboards."
       },
       "automations": {
         "title": "Business Automations",
         "problem": "Repetitive manual work slows everything else down.",
-        "body": "We automate form confirmations, appointment reminders, lead storage, enquiry routing, recurring reports and follow-up workflows, so routine tasks happen without anyone doing them by hand.",
-        "example": "A new enquiry is saved automatically and the right person is notified straight away."
+        "body": "We automate form confirmations, appointment reminders, lead storage, enquiry routing, recurring reports and follow-up workflows, so routine tasks happen without anyone doing them by hand."
       },
       "analytics": {
         "title": "Analytics & Reporting",
         "problem": "Without clear analytics, it's hard to know what's actually working.",
-        "body": "Simple dashboards and recurring reports cover website traffic, lead sources, conversion tracking, service interest and campaign performance — in plain language, not raw data.",
-        "example": "A short monthly report showing where new customers are coming from."
+        "body": "Simple dashboards and recurring reports cover website traffic, lead sources, conversion tracking, service interest and campaign performance — in plain language, not raw data."
       },
       "googleBusiness": {
         "title": "Google Business & Local Presence",
         "problem": "Low visibility on Google and Google Maps means nearby customers can't find the business.",
-        "body": "We set up and maintain the Google Business Profile — hours, services, images, website links — alongside a simple review strategy to build local trust.",
-        "example": "A complete profile with hours, photos and a request-a-review flow."
+        "body": "We set up and maintain the Google Business Profile — hours, services, images, website links — alongside a simple review strategy to build local trust."
       },
       "social": {
         "title": "Social Media & Digital Marketing",
         "problem": "Inconsistent social media activity makes a business look inactive or unreliable.",
-        "body": "Content planning, post concepts, captions and short-form videos, plus simple promotional campaigns when needed — with scheduling support and simple performance reporting.",
-        "example": "A monthly content plan with ready-to-post captions, templates and a simple promotional campaign."
+        "body": "Content planning, post concepts, captions and short-form videos, plus simple promotional campaigns when needed — with scheduling support and simple performance reporting."
       },
       "ai": {
         "title": "AI-Assisted Workflows",
         "problem": "AI and automation can feel confusing, or like they add complexity instead of removing it.",
-        "body": "We use AI only where it saves real time — FAQ assistants, review analysis, enquiry classification, lead summaries and smart recommendations.",
-        "example": "Incoming enquiries are tagged by topic and urgency before a human replies."
+        "body": "We use AI only where it saves real time — FAQ assistants, review analysis, enquiry classification, lead summaries and smart recommendations."
       }
     },
     "cta": {
