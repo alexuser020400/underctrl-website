@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { PortfolioEmptyState } from "@/components/portfolio/portfolio-empty-state";
+import { buildAlternates } from "@/lib/seo";
 
 export async function generateMetadata({
   params,
@@ -13,6 +14,7 @@ export async function generateMetadata({
   return {
     title: t("badge"),
     description: t("description"),
+    alternates: buildAlternates(locale, "/portfolio"),
   };
 }
 

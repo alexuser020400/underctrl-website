@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ButtonLink } from "@/components/ui/button-link";
 import { routing } from "@/i18n/routing";
+import { buildAlternates } from "@/lib/seo";
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -18,6 +19,7 @@ export async function generateMetadata({
   return {
     title: t("badge"),
     description: t("paragraph"),
+    alternates: buildAlternates(locale, "/privacy"),
   };
 }
 
