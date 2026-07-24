@@ -56,7 +56,7 @@ export function MobileMenu() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[60] bg-[#16191c]/98 backdrop-blur-2xl lg:hidden"
+            className="fixed inset-0 z-[60] bg-[#16191c]/98 lg:hidden"
           >
             <motion.nav
               aria-label="Mobile navigation"
