@@ -215,7 +215,7 @@ export function BusinessProblemsSection() {
                     whileInView={motionProps.whileInView}
                     viewport={{ once: true, amount: 0.4 }}
                     transition={motionProps.transition}
-                    className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
+                    className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
                   >
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
                       <Icon size={16} strokeWidth={1.8} className="sm:h-[18px] sm:w-[18px]" />
@@ -267,7 +267,7 @@ export function BusinessProblemsSection() {
                     whileInView={motionProps.whileInView}
                     viewport={{ once: true, amount: 0.4 }}
                     transition={motionProps.transition}
-                    className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
+                    className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
                   >
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
                       <Icon size={16} strokeWidth={1.8} className="sm:h-[18px] sm:w-[18px]" />
@@ -340,7 +340,7 @@ export function BusinessProblemsSection() {
               transition={fadeUpTransition(0.1, 0.7)}
               className="relative mx-auto flex h-[210px] w-full max-w-[320px] items-center justify-between sm:h-[240px] sm:max-w-[380px] lg:mx-0 lg:h-[280px] lg:max-w-none lg:flex-1"
             >
-              <div className="flex min-w-[128px] items-center gap-3 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-3.5 py-3 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:px-4 sm:py-3.5 lg:min-w-[168px]">
+              <div className="flex min-w-[128px] items-center gap-3 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-3.5 py-3 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:min-w-[150px] sm:px-4 sm:py-3.5 lg:min-w-[168px]">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
                   <FileSpreadsheet size={18} strokeWidth={1.8} />
                 </span>
@@ -369,7 +369,7 @@ export function BusinessProblemsSection() {
                 <RefreshCw size={24} strokeWidth={1.8} />
               </motion.div>
 
-              <div className="flex min-w-[128px] items-center gap-3 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-3.5 py-3 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:min-w-[150px] sm:px-4 sm:py-3.5 lg:min-w-[168px]">
+              <div className="flex min-w-[128px] items-center gap-3 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-3.5 py-3 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:min-w-[150px] sm:px-4 sm:py-3.5 lg:min-w-[168px]">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-10 sm:w-10">
                   <LayoutDashboard size={18} strokeWidth={1.8} />
                 </span>

@@ -162,7 +162,7 @@ export function HeroEcosystem() {
         initial={{ opacity: 0, scale: 0.75 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-        className="absolute left-1/2 top-1/2 flex h-32 w-32 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-white/15 bg-[#1c1f22]/95 shadow-[0_0_80px_rgba(55,223,255,0.12)] backdrop-blur-xl sm:h-48 sm:w-48"
+        className="absolute left-1/2 top-1/2 flex h-32 w-32 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-white/15 bg-[#1c1f22]/95 shadow-[0_0_80px_rgba(55,223,255,0.12)] sm:backdrop-blur-xl sm:h-48 sm:w-48"
       >
         <motion.div
           animate={motionEnabled ? { rotate: [0, 4, -3, 0] } : undefined}
@@ -214,7 +214,7 @@ export function HeroEcosystem() {
               : { duration: 0.3, delay: 0 }
           }
           whileHover={{ scale: 1.08, y: -4 }}
-          className={`absolute ${className} flex items-center gap-0 rounded-2xl border border-white/10 bg-white/[0.06] px-2.5 py-2.5 shadow-[0_18px_50px_rgba(0,0,0,0.22)] backdrop-blur-xl sm:gap-2.5 sm:px-4 sm:py-3`}
+          className={`absolute ${className} flex items-center gap-0 rounded-2xl border border-white/10 bg-white/[0.06] px-2.5 py-2.5 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:gap-2.5 sm:px-4 sm:py-3`}
         >
           <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[var(--cyan)] sm:h-9 sm:w-9">
             <Icon size={16} strokeWidth={1.8} className="sm:h-[18px] sm:w-[18px]" />
