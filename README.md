@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Under Ctrl — Digital Services Website
 
-## Getting Started
+Bilingual (Greek/English) marketing site for Under Ctrl Digital Services, a
+digital technology studio building websites, booking systems, business
+automations, analytics and AI-assisted workflows for small businesses.
 
-First, run the development server:
+> Your business, connected.
+
+## Stack
+
+- [Next.js](https://nextjs.org) (App Router) + TypeScript + React
+- [Tailwind CSS](https://tailwindcss.com) for styling
+- [Motion](https://motion.dev) for animation
+- [next-intl](https://next-intl.dev) for the Greek/English routing and content
+- [Resend](https://resend.com) for transactional email from the contact form
+
+## Getting started
 
 ```bash
+npm install
+cp .env.example .env.local   # fill in RESEND_API_KEY to actually send contact-form emails
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) — it redirects to the
+default locale (`/el`). English lives under `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command         | Description                        |
+| --------------- | ----------------------------------- |
+| `npm run dev`   | Start the local dev server          |
+| `npm run lint`  | Run ESLint                          |
+| `npm run build` | Production build                    |
+| `npm run start` | Serve the production build          |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/app/[locale]/       route pages (home, services, portfolio, about, contact, privacy)
+src/app/actions/        server actions (contact form submission)
+src/components/         layout, home, services, contact, about, portfolio, ui
+src/i18n/                next-intl routing config
+messages/el.json         Greek copy (default locale)
+messages/en.json         English copy
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Status
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Live: bilingual routing, homepage, services/portfolio/about/contact pages,
+contact form (Resend), SEO metadata (sitemap, robots, hreflang, Open Graph).
 
-## Deploy on Vercel
+Not yet built: database-backed enquiry storage, analytics, cookie consent,
+legal pages beyond a placeholder privacy notice, deployment.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See `CLAUDE.md` for the full project brief and conventions used in this repo.
