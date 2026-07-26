@@ -213,7 +213,7 @@ export function BusinessProblemsSection() {
                     key={labelKey}
                     initial={motionProps.initial}
                     whileInView={motionProps.whileInView}
-                    viewport={{ once: true, amount: 0.4 }}
+                    viewport={{ once: false, amount: 0.4 }}
                     transition={motionProps.transition}
                     className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
                   >
@@ -265,7 +265,7 @@ export function BusinessProblemsSection() {
                     key={labelKey}
                     initial={motionProps.initial}
                     whileInView={motionProps.whileInView}
-                    viewport={{ once: true, amount: 0.4 }}
+                    viewport={{ once: false, amount: 0.4 }}
                     transition={motionProps.transition}
                     className={`absolute flex min-w-[108px] items-center gap-2 rounded-2xl border border-white/10 bg-[#1e2226]/90 px-2.5 py-2 shadow-[0_18px_50px_rgba(0,0,0,0.22)] sm:backdrop-blur-xl sm:min-w-[150px] sm:gap-3 sm:px-4 sm:py-3.5 lg:min-w-[168px] ${className}`}
                   >
@@ -286,7 +286,7 @@ export function BusinessProblemsSection() {
                     ? { opacity: 1 }
                     : { opacity: [0.6, 1, 0.6], x: 0 }
                 }
-                viewport={{ once: true, amount: 0.4 }}
+                viewport={{ once: false, amount: 0.4 }}
                 transition={
                   prefersReducedMotion
                     ? { duration: 0.3 }
@@ -350,11 +350,12 @@ export function BusinessProblemsSection() {
               </div>
 
               <motion.div
-                animate={
+                whileInView={
                   prefersReducedMotion
                     ? undefined
                     : { rotate: 360 }
                 }
+                viewport={{ once: false, amount: 0.4 }}
                 transition={
                   prefersReducedMotion
                     ? undefined
@@ -380,10 +381,11 @@ export function BusinessProblemsSection() {
 
               {motionEnabled && (
                 <motion.div
-                  animate={{
+                  whileInView={{
                     x: isDesktop ? [-70, 70, -70] : [-42, 42, -42],
                     opacity: [0, 1, 0],
                   }}
+                  viewport={{ once: false, amount: 0.4 }}
                   transition={{
                     duration: isDesktop ? 5 : 6.5,
                     repeat: Infinity,
@@ -413,11 +415,12 @@ export function BusinessProblemsSection() {
 
           <motion.div
             aria-hidden="true"
-            animate={
+            whileInView={
               motionEnabled
                 ? { scale: [0.9, 1.06, 0.9], opacity: [0.35, 0.6, 0.35] }
                 : undefined
             }
+            viewport={{ once: false, amount: 0.4 }}
             transition={
               motionEnabled
                 ? { duration: 7, repeat: Infinity, ease: "easeInOut" }
@@ -499,9 +502,10 @@ export function BusinessProblemsSection() {
               className="absolute left-1/2 top-[62%] flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/15 bg-[#1c1f22]/95 shadow-[0_0_60px_rgba(201,255,61,0.15)] sm:h-24 sm:w-24"
             >
               <motion.div
-                animate={
+                whileInView={
                   motionEnabled ? { rotate: [0, 5, -4, 0] } : undefined
                 }
+                viewport={{ once: false, amount: 0.4 }}
                 transition={
                   motionEnabled
                     ? { duration: 6, repeat: Infinity, ease: "easeInOut" }

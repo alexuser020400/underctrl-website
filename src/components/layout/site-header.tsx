@@ -36,7 +36,7 @@ export function SiteHeader() {
         aria-hidden="true"
         className={`absolute inset-0 -z-10 border-b transition-colors duration-300 ${
           isScrolled
-            ? "border-white/[0.06] bg-[var(--background)]/90 backdrop-blur-xl"
+            ? "border-white/[0.06] bg-[var(--background)]/95 sm:bg-[var(--background)]/90 sm:backdrop-blur-xl"
             : "border-transparent bg-transparent"
         }`}
       />
