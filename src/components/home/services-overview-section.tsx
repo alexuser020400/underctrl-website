@@ -53,7 +53,7 @@ export function ServicesOverviewSection() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[-10rem] top-[4rem] -z-10 h-[30rem] w-[30rem] rounded-full bg-[var(--lime)]/[0.03] blur-[100px]"
+        className="hidden pointer-events-none absolute left-[-10rem] top-[4rem] -z-10 h-[30rem] w-[30rem] rounded-full bg-[var(--lime)]/[0.03] blur-[100px] sm:block"
       />
 
       <div className="site-container">

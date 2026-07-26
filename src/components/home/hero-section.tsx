@@ -17,7 +17,7 @@ export function HeroSection() {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[-15rem] top-[10rem] -z-10 h-[35rem] w-[35rem] rounded-full bg-[var(--lime)]/[0.025] blur-[100px]"
+        className="hidden pointer-events-none absolute left-[-15rem] top-[10rem] -z-10 h-[35rem] w-[35rem] rounded-full bg-[var(--lime)]/[0.025] blur-[100px] sm:block"
       />
 
       <div className="site-container grid min-h-[calc(100vh-6rem)] items-center gap-10 pb-12 sm:min-h-[calc(100vh-8rem)] sm:gap-12 sm:pb-16 lg:grid-cols-[0.88fr_1.12fr] lg:gap-6">

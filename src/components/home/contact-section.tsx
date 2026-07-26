@@ -34,7 +34,7 @@ export function ContactSection() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-[-10rem] bottom-[-6rem] -z-10 h-[30rem] w-[30rem] rounded-full bg-[var(--cyan)]/[0.04] blur-[110px]"
+        className="hidden pointer-events-none absolute right-[-10rem] bottom-[-6rem] -z-10 h-[30rem] w-[30rem] rounded-full bg-[var(--cyan)]/[0.04] blur-[110px] sm:block"
       />
 
       <div className="site-container grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">

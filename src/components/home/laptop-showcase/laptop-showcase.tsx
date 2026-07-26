@@ -87,11 +87,11 @@ export function LaptopShowcase() {
     <>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-[8%] h-[26rem] w-[26rem] -translate-x-1/2 rounded-full bg-[#4d6bff]/[0.05] blur-[110px]"
+        className="hidden pointer-events-none absolute left-1/2 top-[8%] h-[26rem] w-[26rem] -translate-x-1/2 rounded-full bg-[#4d6bff]/[0.05] blur-[110px] sm:block"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-[6%] right-[8%] h-[20rem] w-[20rem] rounded-full bg-[#8b5cf6]/[0.06] blur-[100px]"
+        className="hidden pointer-events-none absolute bottom-[6%] right-[8%] h-[20rem] w-[20rem] rounded-full bg-[#8b5cf6]/[0.06] blur-[100px] sm:block"
       />
     </>
   );

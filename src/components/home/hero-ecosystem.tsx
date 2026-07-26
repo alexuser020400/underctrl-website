@@ -99,7 +99,7 @@ export function HeroEcosystem() {
 
       <motion.div
         aria-hidden="true"
-        className="absolute left-1/2 top-1/2 h-[58%] w-[58%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--cyan)]/10 blur-[70px]"
+        className="hidden absolute left-1/2 top-1/2 h-[58%] w-[58%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--cyan)]/10 blur-[70px] sm:block"
         animate={
           motionEnabled
             ? { scale: [0.9, 1.08, 0.9], opacity: [0.35, 0.65, 0.35] }

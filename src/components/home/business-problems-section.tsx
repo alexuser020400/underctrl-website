@@ -149,7 +149,7 @@ export function BusinessProblemsSection() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-[-12rem] top-[6rem] -z-10 h-[32rem] w-[32rem] rounded-full bg-[var(--cyan)]/[0.03] blur-[100px]"
+        className="hidden pointer-events-none absolute right-[-12rem] top-[6rem] -z-10 h-[32rem] w-[32rem] rounded-full bg-[var(--cyan)]/[0.03] blur-[100px] sm:block"
       />
 
       <div className="site-container">
@@ -426,7 +426,7 @@ export function BusinessProblemsSection() {
                 ? { duration: 7, repeat: Infinity, ease: "easeInOut" }
                 : undefined
             }
-            className="pointer-events-none absolute left-1/2 top-[40%] h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--lime)]/10 blur-[60px]"
+            className="hidden pointer-events-none absolute left-1/2 top-[40%] h-40 w-40 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[var(--lime)]/10 blur-[60px] sm:block"
           />
 
           <div

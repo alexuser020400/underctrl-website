@@ -45,7 +45,7 @@ export function LaptopDevice({
     >
       <motion.div
         style={{ opacity: screenGlow }}
-        className="pointer-events-none absolute left-1/2 top-[6%] h-32 w-[130%] -translate-x-1/2 rounded-full bg-gradient-to-r from-[#4d6bff] via-[#8b5cf6] to-[#4d6bff] blur-[55px]"
+        className="hidden pointer-events-none absolute left-1/2 top-[6%] h-32 w-[130%] -translate-x-1/2 rounded-full bg-gradient-to-r from-[#4d6bff] via-[#8b5cf6] to-[#4d6bff] blur-[55px] sm:block"
       />
 
       {/* Lid: bezel + screen, hinges open around its bottom edge */}
