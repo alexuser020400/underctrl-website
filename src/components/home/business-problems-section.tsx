@@ -19,6 +19,7 @@ import {
   RefreshCw,
   Workflow,
 } from "lucide-react";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -94,10 +95,10 @@ export function BusinessProblemsSection() {
     getIsDesktopServerSnapshot,
   );
 
-  const motionEnabled = !prefersReducedMotion;
+  const motionEnabled = !useHydratedReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
-    ? { opacity: 0 }
+    ? { opacity: 0, y: 0 }
     : { opacity: 0, y: 24 };
   const fadeUpInView = prefersReducedMotion
     ? { opacity: 1 }
@@ -113,7 +114,7 @@ export function BusinessProblemsSection() {
 
   function chipMotion(index: number) {
     const initial = prefersReducedMotion
-      ? { opacity: 0 }
+      ? { opacity: 0, scale: 1, y: 0 }
       : { opacity: 0, scale: 0.85, y: 14 };
 
     const amplitude = isDesktop ? 9 : 6;
@@ -280,7 +281,7 @@ export function BusinessProblemsSection() {
               })}
 
               <motion.div
-                initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, x: 16 }}
+                initial={prefersReducedMotion ? { opacity: 0, x: 0 } : { opacity: 0, x: 16 }}
                 whileInView={
                   prefersReducedMotion
                     ? { opacity: 1 }
@@ -493,7 +494,7 @@ export function BusinessProblemsSection() {
             <motion.div
               initial={
                 prefersReducedMotion
-                  ? { opacity: 0 }
+                  ? { opacity: 0, scale: 1 }
                   : { opacity: 0, scale: 0.75 }
               }
               whileInView={{ opacity: 1, scale: 1 }}

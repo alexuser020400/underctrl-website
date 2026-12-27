@@ -12,7 +12,7 @@ export function ContactSection() {
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
-    ? { opacity: 0 }
+    ? { opacity: 0, y: 0 }
     : { opacity: 0, y: 20 };
   const fadeUpInView = prefersReducedMotion
     ? { opacity: 1 }

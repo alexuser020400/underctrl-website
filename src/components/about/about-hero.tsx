@@ -9,7 +9,7 @@ export function AboutHero() {
   const prefersReducedMotion = useReducedMotion();
 
   const fadeUpInitial = prefersReducedMotion
-    ? { opacity: 0 }
+    ? { opacity: 0, y: 0 }
     : { opacity: 0, y: 24 };
   const fadeUpInView = prefersReducedMotion
     ? { opacity: 1 }

@@ -4,13 +4,13 @@ import { useRef } from "react";
 import { useSyncExternalStore } from "react";
 import {
   useMotionValue,
-  useReducedMotion,
   useScroll,
   useSpring,
   useTransform,
 } from "motion/react";
 import { useTranslations } from "next-intl";
 import { LaptopDevice } from "@/components/home/laptop-showcase/laptop-device";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 
 const DESKTOP_QUERY = "(min-width: 1024px)";
 
@@ -30,7 +30,7 @@ function getIsDesktopServerSnapshot() {
 
 export function LaptopShowcase() {
   const t = useTranslations("home.laptopShowcase");
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useHydratedReducedMotion();
   const isDesktop = useSyncExternalStore(
     subscribeToDesktopQuery,
     getIsDesktopSnapshot,

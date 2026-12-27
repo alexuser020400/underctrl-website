@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion, type Transition } from "motion/react";
+import { motion, type Transition } from "motion/react";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 
 /**
  * Shared glass-panel chrome every service visual renders inside, so all
@@ -48,7 +49,7 @@ export function MiniCard({
 }
 
 export function StatusDot({ color = "var(--lime)" }: { color?: string }) {
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useHydratedReducedMotion();
   const pulseTransition: Transition = {
     duration: 2.2,
     repeat: Infinity,
@@ -74,6 +75,6 @@ export function StatusDot({ color = "var(--lime)" }: { color?: string }) {
 }
 
 export function useSceneMotion() {
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useHydratedReducedMotion();
   return { prefersReducedMotion, animate: !prefersReducedMotion };
 }

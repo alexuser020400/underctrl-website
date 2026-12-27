@@ -28,7 +28,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         id: "controller",
         title: "Ποιος είναι υπεύθυνος για τα δεδομένα σου",
         paragraphs: [
-          "Υπεύθυνος επεξεργασίας είναι ο Alexandros Passalidis. Το Under Ctrl είναι προσωπικό του project και όχι καταχωρισμένη εταιρεία.",
+          "Υπεύθυνος επεξεργασίας είναι ο Αλέξανδρος Πασσαλίδης. Το Under Ctrl είναι προσωπικό του project και όχι καταχωρισμένη εταιρεία.",
           "Για οτιδήποτε αφορά τα προσωπικά σου δεδομένα, γράψε στο hello@underctrl.gr.",
         ],
       },
@@ -80,8 +80,8 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         ],
         items: [
           {
-            term: "Vercel Inc. (ΗΠΑ).",
-            text: "Φιλοξενεί το site και επεξεργάζεται την υποβολή της φόρμας.",
+            term: "Cloudflare, Inc. (ΗΠΑ).",
+            text: "Φιλοξενεί το site, το προστατεύει από κακόβουλη κίνηση και επεξεργάζεται την υποβολή της φόρμας.",
           },
           {
             term: "Resend (ΗΠΑ).",
@@ -89,7 +89,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
           },
           {
             term: "Papaki.",
-            text: "Φιλοξενεί το email hello@underctrl.gr, όπου φτάνουν τα μηνύματα.",
+            text: "Φιλοξενεί το email hello@underctrl.gr, όπου φτάνουν τα μηνύματα. Τα διαβάζουμε με εφαρμογή email, οπότε αντίγραφα υπάρχουν και στις συσκευές του υπευθύνου επεξεργασίας.",
           },
         ],
         closing:
@@ -99,8 +99,8 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         id: "transfers",
         title: "Διαβίβαση εκτός Ευρωπαϊκής Ένωσης",
         paragraphs: [
-          "Η Vercel και η Resend είναι εταιρείες των ΗΠΑ, οπότε τα δεδομένα σου μπορεί να διαβιβαστούν εκεί. Η Resend αναφέρει ότι αποθηκεύει τα δεδομένα στις ΗΠΑ.",
-          "Και οι δύο δηλώνουν ότι συμμετέχουν στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ (EU-U.S. Data Privacy Framework). Η Resend εφαρμόζει επίσης τις τυποποιημένες συμβατικές ρήτρες της Ευρωπαϊκής Επιτροπής. Για περισσότερες πληροφορίες ή για το πώς θα λάβεις αντίγραφο των εγγυήσεων, γράψε μας.",
+          "Η Cloudflare και η Resend είναι εταιρείες των ΗΠΑ, οπότε τα δεδομένα σου μπορεί να διαβιβαστούν εκεί. Η Resend αναφέρει ότι αποθηκεύει τα δεδομένα στις ΗΠΑ.",
+          "Και οι δύο δηλώνουν ότι συμμετέχουν στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ (EU-U.S. Data Privacy Framework). Οι συμβάσεις τους για την επεξεργασία δεδομένων περιλαμβάνουν και τις τυποποιημένες συμβατικές ρήτρες της Ευρωπαϊκής Επιτροπής. Για περισσότερες πληροφορίες ή για το πώς θα λάβεις αντίγραφο των εγγυήσεων, γράψε μας.",
         ],
       },
       {
@@ -109,19 +109,19 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           {
             term: "Μηνύματα στο email μας.",
-            text: "Έως έξι μήνες μετά το τέλος της επικοινωνίας. Τα κρατάμε περισσότερο μόνο αν χρειάζεται, για παράδειγμα επειδή ξεκινήσαμε συνεργασία, το απαιτεί ο νόμος ή υπάρχει νομική αξίωση.",
+            text: "Έως έξι μήνες μετά το τέλος της επικοινωνίας, μαζί με τις απαντήσεις μας. Τα κρατάμε περισσότερο μόνο αν χρειάζεται, για παράδειγμα επειδή ξεκινήσαμε συνεργασία, το απαιτεί ο νόμος ή υπάρχει νομική αξίωση.",
           },
           {
             term: "Αντίγραφα στη Resend.",
             text: "Σύμφωνα με τον πάροχο, τα email και τα αρχεία καταγραφής διατηρούνται για 30 ημέρες.",
           },
           {
-            term: "Αρχεία καταγραφής της Vercel.",
-            text: "Διατηρούνται για το περιορισμένο διάστημα που ορίζει ο πάροχος. Το site δεν γράφει σε αυτά το περιεχόμενο της φόρμας.",
+            term: "Αρχεία καταγραφής στη Cloudflare.",
+            text: "Καταγράφουμε μόνο τεχνικά σφάλματα του site, για έως 7 ημέρες, και όχι το περιεχόμενο της φόρμας. Η Cloudflare επεξεργάζεται και η ίδια τεχνικά δεδομένα, όπως η διεύθυνση IP, σύμφωνα με τη δική της πολιτική.",
           },
           {
             term: "Έλεγχος για spam.",
-            text: "Όταν στέλνεις τη φόρμα, η διεύθυνση IP σου μένει προσωρινά στη μνήμη του server, για να μετρηθούν οι υποβολές. Δεν την αποθηκεύουμε σε αρχείο ή βάση δεδομένων.",
+            text: "Όταν στέλνεις τη φόρμα, η διεύθυνση IP σου χρησιμοποιείται προσωρινά, στη μνήμη του server και στον μετρητή της Cloudflare, για να μετρηθούν οι υποβολές. Δεν την αποθηκεύουμε σε αρχείο ή βάση δεδομένων.",
           },
         ],
       },
@@ -222,8 +222,8 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         ],
         items: [
           {
-            term: "Vercel Inc. (USA).",
-            text: "Hosts the site and processes the form submission.",
+            term: "Cloudflare, Inc. (USA).",
+            text: "Hosts the site, protects it from malicious traffic and processes the form submission.",
           },
           {
             term: "Resend (USA).",
@@ -231,7 +231,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
           },
           {
             term: "Papaki.",
-            text: "Hosts the hello@underctrl.gr mailbox, where messages arrive.",
+            text: "Hosts the hello@underctrl.gr mailbox, where messages arrive. We read them in an email app, so copies also exist on the data controller's devices.",
           },
         ],
         closing:
@@ -241,8 +241,8 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         id: "transfers",
         title: "Transfers outside the European Union",
         paragraphs: [
-          "Vercel and Resend are US companies, so your data may be transferred there. Resend states that it stores data in the United States.",
-          "Both state that they take part in the EU-U.S. Data Privacy Framework. Resend also applies the European Commission's Standard Contractual Clauses. For more information, or to find out how to get a copy of the safeguards, write to us.",
+          "Cloudflare and Resend are US companies, so your data may be transferred there. Resend states that it stores data in the United States.",
+          "Both state that they take part in the EU-U.S. Data Privacy Framework. Their data processing agreements also include the European Commission's Standard Contractual Clauses. For more information, or to find out how to get a copy of the safeguards, write to us.",
         ],
       },
       {
@@ -251,19 +251,19 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           {
             term: "Messages in our mailbox.",
-            text: "Up to six months after our communication ends. We keep them longer only where needed, for example because we started working together, the law requires it or there is a legal claim.",
+            text: "Up to six months after our communication ends, together with our replies. We keep them longer only where needed, for example because we started working together, the law requires it or there is a legal claim.",
           },
           {
             term: "Copies at Resend.",
             text: "According to the provider, emails and logs are kept for 30 days.",
           },
           {
-            term: "Vercel logs.",
-            text: "Kept for the limited period set by the provider. The site does not write the content of the form to them.",
+            term: "Logs at Cloudflare.",
+            text: "We only log technical errors of the site, for up to 7 days, and not the content of the form. Cloudflare also processes technical data itself, such as your IP address, under its own policy.",
           },
           {
             term: "Spam check.",
-            text: "When you send the form, your IP address stays temporarily in the server's memory so submissions can be counted. We don't save it to a file or database.",
+            text: "When you send the form, your IP address is used temporarily, in the server's memory and in Cloudflare's counter, so submissions can be counted. We don't save it to a file or database.",
           },
         ],
       },

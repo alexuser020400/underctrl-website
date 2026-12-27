@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { useTranslations } from "next-intl";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 
 export function ServicesHero() {
   const t = useTranslations("servicesPage");
   const cyclingWords = t.raw("cyclingWords") as string[];
-  const prefersReducedMotion = useReducedMotion();
+  const prefersReducedMotion = useHydratedReducedMotion();
   const [index, setIndex] = useState(0);
 
   useEffect(() => {

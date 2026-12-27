@@ -13,6 +13,8 @@
     { "binding": "WORKER_SELF_REFERENCE", "service": "underctrl-website" }
   ],
   "images": { "binding": "IMAGES" },
+  // About three times the highest CPU time measured (a cold form submission).
+  "limits": { "cpu_ms": 1000 },
   // Contact form: submissions per visitor address, per minute.
   "ratelimits": [
     {
