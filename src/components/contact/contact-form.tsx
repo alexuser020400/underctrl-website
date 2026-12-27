@@ -11,7 +11,11 @@ const inputClasses =
 const labelClasses =
   "mb-2 block text-sm font-medium text-[var(--foreground-secondary)]";
 
-export function ContactForm() {
+export function ContactForm({
+  headingLevel: Heading = "h3",
+}: {
+  headingLevel?: "h2" | "h3";
+}) {
   const t = useTranslations("contactForm");
   const [status, setStatus] = useState<
     "idle" | "submitting" | "error" | "success"
@@ -69,9 +73,9 @@ export function ContactForm() {
           <span className="flex h-14 w-14 items-center justify-center rounded-full bg-[var(--lime)]/12 text-[var(--lime)]">
             <CheckCircle2 size={28} strokeWidth={1.8} />
           </span>
-          <h3 className="display-font mt-6 text-2xl font-semibold tracking-[-0.02em]">
+          <Heading className="display-font mt-6 text-2xl font-semibold tracking-[-0.02em]">
             {t("successTitle")}
-          </h3>
+          </Heading>
           <p className="mt-3 max-w-sm text-[0.95rem] leading-7 text-[var(--foreground-secondary)]">
             {t("successBody")}
           </p>
@@ -83,9 +87,9 @@ export function ContactForm() {
           noValidate
           className="flex flex-col gap-5"
         >
-          <h3 id={formHeadingId} className="sr-only">
+          <Heading id={formHeadingId} className="sr-only">
             {t("send")}
-          </h3>
+          </Heading>
 
           <input
             type="text"

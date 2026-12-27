@@ -17,7 +17,7 @@ const CARDS = [
   { key: "ai", icon: Bot, labelKey: "aiAssistant" as const, statusKey: "statusAi" as const, fromEcosystem: true },
   { key: "booking", icon: CalendarDays, labelKey: "booking" as const, statusKey: "statusBooking" as const, fromEcosystem: true },
   { key: "social", icon: Share2, labelKey: "social" as const, statusKey: "statusSocial" as const, fromEcosystem: true },
-  { key: "googleBusiness", icon: MapPin, labelKey: "googleBusiness" as const, statusKey: "statusGoogleBusiness" as const, fromEcosystem: true },
+  { key: "googleBusiness", icon: MapPin, labelKey: "googleBusinessLabel" as const, statusKey: "statusGoogleBusiness" as const, fromEcosystem: false },
   { key: "automation", icon: Workflow, labelKey: "automationLabel" as const, statusKey: "statusAutomation" as const, fromEcosystem: false },
 ];
 

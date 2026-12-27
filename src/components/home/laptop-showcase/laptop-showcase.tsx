@@ -100,7 +100,7 @@ export function LaptopShowcase() {
     return (
       <section className="relative isolate overflow-hidden py-20 sm:py-28">
         {ambientGlow}
-        <h2 className="sr-only">{t("srDescription")}</h2>
+        <p className="sr-only">{t("srDescription")}</p>
         <div
           style={{ perspective: "1600px" }}
           className="site-container flex justify-center py-6"
@@ -126,7 +126,7 @@ export function LaptopShowcase() {
     >
       <div className="sticky top-0 isolate flex h-screen items-center justify-center overflow-hidden">
         {ambientGlow}
-        <h2 className="sr-only">{t("srDescription")}</h2>
+        <p className="sr-only">{t("srDescription")}</p>
         <div
           style={{ perspective: isDesktop ? "1800px" : "1200px" }}
           className="site-container flex justify-center"

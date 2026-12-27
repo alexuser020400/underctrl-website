@@ -51,9 +51,9 @@ export async function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--foreground-muted)]">
+            <h2 className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--foreground-muted)]">
               {tf("company")}
-            </h3>
+            </h2>
             <ul className="mt-5 flex flex-col gap-3">
               {companyLinks.map((link) => (
                 <li key={link.label}>
@@ -69,9 +69,9 @@ export async function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--foreground-muted)]">
+            <h2 className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--foreground-muted)]">
               {tf("contact")}
-            </h3>
+            </h2>
             <ul className="mt-5 flex flex-col gap-4">
               <li>
                 <a

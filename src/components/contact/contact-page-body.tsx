@@ -63,7 +63,7 @@ export function ContactPageBody() {
           transition={fadeUpTransition(0.1, 0.7)}
           className="scroll-mt-28 sm:scroll-mt-32"
         >
-          <ContactForm />
+          <ContactForm headingLevel="h2" />
         </motion.div>
       </div>
     </section>

@@ -23,11 +23,13 @@
     "madeWith": "Made with ❤ by Under Ctrl"
   },
   "home": {
+    "metaTitle": "Website Design & Automation",
+    "metaDescription": "We build websites, online booking systems and automations for small businesses in Greece and abroad, so your everyday tools work together.",
     "hero": {
       "badge": "We strengthen your business's digital presence",
       "headlineLine1": "Your business,",
       "headlineLine2": "connected.",
-      "paragraph": "Websites, social media, automations and AI-powered workflows designed to work together—so your business becomes simpler to manage and easier to grow.",
+      "paragraph": "We build websites, online booking systems and automations for small businesses. We also look after your Google Business Profile, social media and reporting, so everything works together.",
       "startButton": "Start your project",
       "exploreButton": "Explore solutions",
       "tagWeb": "Web experiences",
@@ -36,13 +38,13 @@
       "tagData": "Data & AI"
     },
     "ecosystem": {
-      "ariaLabel": "Under Ctrl connects website, booking, AI assistant, analytics, social media and Google Business into one connected system",
+      "ariaLabel": "Under Ctrl connects website, booking, AI assistant, analytics, social media and Google Business Profile into one connected system",
       "hubSubtitle": "One Connected System",
       "website": "Website",
       "booking": "Booking",
       "aiAssistant": "AI Assistant",
       "analytics": "Analytics",
-      "googleBusiness": "Google Business",
+      "googleBusiness": "Google Business Profile",
       "social": "Social Media"
     },
     "problems": {
@@ -78,7 +80,7 @@
       }
     },
     "laptopShowcase": {
-      "srDescription": "An illustration of the Under Ctrl dashboard, bringing your website, bookings, AI assistant, analytics, social media and Google Business profile into one connected view.",
+      "srDescription": "An illustration of the Under Ctrl dashboard, bringing your website, bookings, AI assistant, analytics, social media and Google Business Profile into one connected view.",
       "liveLabel": "Live",
       "title": "Everything under control.",
       "automationLabel": "Automation",
@@ -86,6 +88,7 @@
       "statusAi": "Active",
       "statusBooking": "Synced",
       "statusSocial": "Scheduled",
+      "googleBusinessLabel": "Google Business",
       "statusGoogleBusiness": "Connected",
       "statusAutomation": "Running",
       "statusAnalytics": "Trending up"
@@ -112,7 +115,7 @@
           "outcome": "Clearer understanding of what works and where improvements are needed."
         },
         "googleBusiness": {
-          "title": "Google Business & Local",
+          "title": "Google Business Profile & Local Presence",
           "outcome": "More nearby customers can find and trust the business."
         },
         "social": {
@@ -154,13 +157,15 @@
     "errorGeneric": "Something went wrong sending your message. Please email us directly at hello@underctrl.gr."
   },
   "servicesPage": {
+    "metaTitle": "Websites, Online Booking & Automation",
+    "metaDescription": "Websites, online booking, automation, reporting, Google Business Profile, social media and AI. See which problem each service solves.",
     "badge": "Our services",
     "cyclingWords": [
       "connect.",
-      "automate.",
+      "save time.",
       "grow."
     ],
-    "headline": "Services built to help your business",
+    "headline": "Websites and automation that help your business",
     "paragraph": "Seven practical services, each solving a specific problem — from a missing website to fragmented tools. Explained in plain business terms, not jargon.",
     "theProblem": "The problem",
     "askAboutThis": "Ask about this",
@@ -186,9 +191,9 @@
         "body": "Simple dashboards and recurring reports cover website traffic, lead sources, conversion tracking, service interest and campaign performance — in plain language, not raw data."
       },
       "googleBusiness": {
-        "title": "Google Business & Local Presence",
+        "title": "Google Business Profile & Local Presence",
         "problem": "Low visibility on Google and Google Maps means nearby customers can't find the business.",
-        "body": "We set up and maintain the Google Business Profile — hours, services, images, website links — alongside a simple review strategy to build local trust."
+        "body": "We set up and maintain your Google Business Profile — hours, services, images, website links — alongside a simple review strategy to build local trust."
       },
       "social": {
         "title": "Social Media & Digital Marketing",
@@ -224,6 +229,8 @@
     "description": "Under Ctrl's portfolio — real client work and interactive demos will appear here as they're delivered."
   },
   "aboutPage": {
+    "metaTitle": "Digital Studio for Small Businesses",
+    "metaDescription": "Under Ctrl is a digital studio helping small businesses with websites, automation and tools that work together. Read about our mission and principles.",
     "badge": "About us",
     "headlinePlain": "A studio built for businesses that don't need more tools —",
     "headlineAccent": "just fewer disconnected ones.",
@@ -253,6 +260,8 @@
     }
   },
   "contactPage": {
+    "metaTitle": "Contact Us About Your Website or Project",
+    "metaDescription": "Tell us what your business needs, from a new website to online booking. We read every enquiry ourselves and reply with practical next steps.",
     "badge": "Contact",
     "headline": "Let's talk about your business.",
     "paragraph": "Tell us what's slowing things down. We read every enquiry ourselves and reply with practical next steps, not a sales pitch.",
