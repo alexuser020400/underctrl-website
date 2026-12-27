@@ -50,7 +50,9 @@ export async function generateMetadata({
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: `${SITE_URL}/${locale}`,
+      // Resolved by Next.js against the current route, so inner pages that
+      // inherit this object report their own URL instead of the homepage.
+      url: "./",
       siteName: "Under Ctrl",
       locale: ogLocale,
       type: "website",
