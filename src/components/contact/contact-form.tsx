@@ -3,7 +3,13 @@
 import { useId, useState, type FormEvent } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { sendContactEmail } from "@/app/actions/contact";
+import { sendContactEmail, type ContactResult } from "@/app/actions/contact";
+import { Link } from "@/i18n/navigation";
+import {
+  CONTACT_LIMITS,
+  parseContactForm,
+  type PreferredContact,
+} from "@/lib/contact-validation";
 
 const inputClasses =
   "w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-[0.95rem] text-[var(--foreground)] placeholder:text-[var(--foreground-muted)] transition-colors focus-visible:border-[var(--lime)]/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)]/40";
@@ -21,44 +27,41 @@ export function ContactForm({
     "idle" | "submitting" | "error" | "success"
   >("idle");
   const [errorMessage, setErrorMessage] = useState("");
+  const [preferredContact, setPreferredContact] =
+    useState<PreferredContact>("email");
   const formHeadingId = useId();
-  const consentId = useId();
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    const data = new FormData(event.currentTarget);
-    const name = String(data.get("name") ?? "").trim();
-    const email = String(data.get("email") ?? "").trim();
-    const message = String(data.get("message") ?? "").trim();
-    const consent = data.get("consent");
+    const form = event.currentTarget;
+    const data = new FormData(form);
 
-    if (!name || !email || !message) {
+    function showError(error: Extract<ContactResult, { success: false }>["error"]) {
       setStatus("error");
-      setErrorMessage(t("errorRequired"));
-      return;
+      setErrorMessage(t(`errors.${error.code}`));
+
+      if ("field" in error) {
+        const input = form.elements.namedItem(error.field);
+        if (input instanceof HTMLElement) input.focus();
+      }
     }
 
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      setStatus("error");
-      setErrorMessage(t("errorEmail"));
-      return;
-    }
-
-    if (!consent) {
-      setStatus("error");
-      setErrorMessage(t("errorConsent"));
+    const check = parseContactForm(data);
+    if (!check.valid) {
+      showError(check.error);
       return;
     }
 
     setStatus("submitting");
-    const result = await sendContactEmail(data);
 
-    if (result.success) {
-      setStatus("success");
-    } else {
-      setStatus("error");
-      setErrorMessage(t("errorGeneric"));
+    try {
+      const result = await sendContactEmail(data);
+
+      if (result.success) setStatus("success");
+      else showError(result.error);
+    } catch {
+      showError({ code: "sendFailed" });
     }
   }
 
@@ -110,6 +113,7 @@ export function ContactForm({
                 name="name"
                 type="text"
                 autoComplete="name"
+                maxLength={CONTACT_LIMITS.name}
                 required
                 className={inputClasses}
                 placeholder={t("namePlaceholder")}
@@ -125,6 +129,7 @@ export function ContactForm({
                 name="email"
                 type="email"
                 autoComplete="email"
+                maxLength={CONTACT_LIMITS.email}
                 required
                 className={inputClasses}
                 placeholder={t("emailPlaceholder")}
@@ -144,6 +149,7 @@ export function ContactForm({
               name="business"
               type="text"
               autoComplete="organization"
+              maxLength={CONTACT_LIMITS.business}
               className={inputClasses}
               placeholder={t("businessPlaceholder")}
             />
@@ -157,7 +163,8 @@ export function ContactForm({
                   type="radio"
                   name="preferredContact"
                   value="email"
-                  defaultChecked
+                  checked={preferredContact === "email"}
+                  onChange={() => setPreferredContact("email")}
                   className="h-4 w-4 accent-[var(--lime)]"
                 />
                 {t("email")}
@@ -167,12 +174,32 @@ export function ContactForm({
                   type="radio"
                   name="preferredContact"
                   value="phone"
+                  checked={preferredContact === "phone"}
+                  onChange={() => setPreferredContact("phone")}
                   className="h-4 w-4 accent-[var(--lime)]"
                 />
                 {t("phone")}
               </label>
             </div>
           </fieldset>
+
+          {preferredContact === "phone" && (
+            <div>
+              <label htmlFor="contact-phone" className={labelClasses}>
+                {t("phoneNumber")}
+              </label>
+              <input
+                id="contact-phone"
+                name="phone"
+                type="tel"
+                autoComplete="tel"
+                maxLength={CONTACT_LIMITS.phone}
+                required
+                className={inputClasses}
+                placeholder={t("phonePlaceholder")}
+              />
+            </div>
+          )}
 
           <div>
             <label htmlFor="contact-message" className={labelClasses}>
@@ -182,22 +209,27 @@ export function ContactForm({
               id="contact-message"
               name="message"
               rows={4}
+              maxLength={CONTACT_LIMITS.message}
               required
               className={`${inputClasses} resize-none`}
               placeholder={t("messagePlaceholder")}
             />
           </div>
 
-          <label className="flex items-start gap-3 text-sm text-[var(--foreground-secondary)]">
-            <input
-              id={consentId}
-              type="checkbox"
-              name="consent"
-              required
-              className="mt-0.5 h-4 w-4 shrink-0 accent-[var(--lime)]"
-            />
-            {t("consent")}
-          </label>
+          <p className="text-sm leading-6 text-[var(--foreground-secondary)]">
+            {t.rich("privacyNotice", {
+              link: (chunks) => (
+                <Link
+                  href="/privacy"
+                  target="_blank"
+                  className="rounded-sm font-semibold text-[var(--foreground)] underline decoration-white/30 underline-offset-4 transition-colors hover:text-[var(--lime)] hover:decoration-[var(--lime)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)]"
+                >
+                  {chunks}
+                  <span className="sr-only"> {t("opensInNewTab")}</span>
+                </Link>
+              ),
+            })}
+          </p>
 
           {status === "error" && (
             <p role="alert" className="text-sm text-[#FF6B6B]">
