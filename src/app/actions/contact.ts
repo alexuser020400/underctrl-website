@@ -1,5 +1,6 @@
 "use server";
 
+import { getCloudflareContext } from "@opennextjs/cloudflare";
 import { headers } from "next/headers";
 import { Resend } from "resend";
 import {
@@ -11,7 +12,7 @@ import { createRateLimiter } from "@/lib/rate-limit";
 const CONTACT_EMAIL_TO = "hello@underctrl.gr";
 const CONTACT_EMAIL_FROM = "Under Ctrl Website <enquiries@send.underctrl.gr>";
 
-const isAllowed = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });
+const isAllowedInMemory = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });
 
 export type ContactResult =
   | { success: true }
@@ -20,14 +21,40 @@ export type ContactResult =
       error: ContactValidationError | { code: "rateLimited" | "sendFailed" };
     };
 
-async function getClientAddress(): Promise<string> {
-  const requestHeaders = await headers();
+declare global {
+  interface CloudflareEnv {
+    /** Set in wrangler.jsonc. */
+    CONTACT_RATE_LIMITER?: {
+      limit(options: { key: string }): Promise<{ success: boolean }>;
+    };
+  }
+}
 
-  return (
-    requestHeaders.get("x-real-ip") ??
-    requestHeaders.get("x-forwarded-for")?.split(",")[0].trim() ??
-    "unknown"
-  );
+/** The Cloudflare bindings, or null when the site runs anywhere else. */
+function getCloudflareEnv(): CloudflareEnv | null {
+  try {
+    return getCloudflareContext().env;
+  } catch {
+    return null;
+  }
+}
+
+async function isAllowed(): Promise<boolean> {
+  const requestHeaders = await headers();
+  const cloudflare = getCloudflareEnv();
+
+  // Only trust the address header that the current host sets itself: a visitor
+  // could send any of the others.
+  const address =
+    requestHeaders.get(cloudflare ? "cf-connecting-ip" : "x-real-ip") ??
+    "unknown";
+
+  if (!isAllowedInMemory(address)) return false;
+
+  const result = await cloudflare?.CONTACT_RATE_LIMITER?.limit({
+    key: address,
+  });
+  return result?.success ?? true;
 }
 
 export async function sendContactEmail(
@@ -44,7 +71,7 @@ export async function sendContactEmail(
     return { success: false, error: result.error };
   }
 
-  if (!isAllowed(await getClientAddress())) {
+  if (!(await isAllowed())) {
     return { success: false, error: { code: "rateLimited" } };
   }
 

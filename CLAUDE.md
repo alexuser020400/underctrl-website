@@ -412,11 +412,18 @@ the homepage section)
 contact form backend (Resend email integration, server-side validation,
 honeypot spam protection — see src/app/actions/contact.ts; needs a real
 RESEND_API_KEY set as an env var to actually send, see .env.example)
+privacy policy page (/privacy) — text in src/content/privacy-policy.ts; every
+statement must match how data is really handled, so update it together with
+any change to the form, hosting or providers
+Cloudflare Workers build via OpenNext (wrangler.jsonc, open-next.config.ts;
+npm run cf:build) — prepared but not deployed, the live site is still on
+Vercel. The routing middleware is src/middleware.ts, not proxy.ts: OpenNext
+supports Node.js proxy only experimentally
 custom 404 pages (locale-aware inside each locale, plus a bilingual
 root-level fallback for unmatched deep paths)
 full bilingual routing — Greek (default) and English, via next-intl,
 always-prefixed /el and /en routes (see memory/site_routing_architecture.md
-for the Next.js 16 "proxy.ts not middleware.ts" gotcha and other details)
+for other details)
 real language switcher with flags in header/mobile nav
 site footer (logo, nav links, real contact details, copyright, Privacy
 Policy link, "made with" credit line) wired sitewide via the root locale
@@ -434,10 +441,7 @@ PostgreSQL
 Prisma
 analytics
 cookie consent (no tracking cookies exist yet to need consent for)
-legal content (privacy/cookies/terms pages intentionally not drafted yet —
-a real privacy policy needs to accurately describe real data handling,
-which doesn't exist until DB-backed storage is built; writing
-polished-looking legal text now would describe a system that isn't real)
+terms page (not drafted yet)
 SEO completion
 deployment
 native-speaker review of the Greek translations (AI-drafted, natural

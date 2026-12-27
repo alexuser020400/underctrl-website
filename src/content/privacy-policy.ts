@@ -17,7 +17,7 @@ type PrivacyPolicy = { intro: string; sections: PolicySection[] };
 export const POLICY_UPDATED = "2026-12-27";
 
 // Every statement describes how the site really works (see
-// src/app/actions/contact.ts, src/lib/rate-limit.ts and src/proxy.ts) or what a
+// src/app/actions/contact.ts, src/lib/rate-limit.ts and src/middleware.ts) or what a
 // provider documents publicly. Update it before changing how data is handled.
 export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
   el: {
