@@ -226,7 +226,30 @@
   },
   "portfolioPage": {
     "badge": "Portfolio",
-    "description": "Under Ctrl's portfolio — real client work and interactive demos will appear here as they're delivered."
+    "metaTitle": "Portfolio: Websites & Client Work",
+    "metaDescription": "See real client work by Under Ctrl. Websites we designed and developed for businesses, with screenshots, key features and a link to each live site.",
+    "headlinePlain": "Real work,",
+    "headlineAccent": "for real businesses.",
+    "paragraph": "See what we built and how it works. Then open the site itself and try it.",
+    "viewProject": "View project",
+    "backToPortfolio": "Back to portfolio",
+    "projectNavLabel": "Project navigation",
+    "nextProject": "Next project: {name}",
+    "visitSite": "Visit the website",
+    "opensInNewTab": "(opens in a new tab)",
+    "aboutHeading": "The business",
+    "locationLabel": "Location",
+    "servicesLabel": "What we did",
+    "goalsHeading": "What the site is built to do",
+    "featuresHeading": "How it works",
+    "mobileHeading": "Just as comfortable on mobile",
+    "mobileParagraph": "Every page adapts to the screen, from the services to the appointment page and contact form.",
+    "deliverablesHeading": "What's included",
+    "cta": {
+      "heading": "Want something like this for your business?",
+      "paragraph": "Tell us what you need and we'll suggest where to start.",
+      "button": "Start a project"
+    }
   },
   "aboutPage": {
     "metaTitle": "Digital Studio for Small Businesses",

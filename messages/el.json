@@ -226,7 +226,30 @@
   },
   "portfolioPage": {
     "badge": "Portfolio",
-    "description": "Το portfolio της Under Ctrl — εδώ θα βλέπεις πραγματικά έργα πελατών και ζωντανά demo, καθώς τα ολοκληρώνουμε."
+    "metaTitle": "Portfolio: Ιστοσελίδες & Έργα Πελατών",
+    "metaDescription": "Δες πραγματικά έργα της Under Ctrl. Ιστοσελίδες που σχεδιάσαμε και αναπτύξαμε για επιχειρήσεις, με εικόνες, λειτουργίες και σύνδεσμο για το live site.",
+    "headlinePlain": "Πραγματική δουλειά,",
+    "headlineAccent": "για πραγματικές επιχειρήσεις.",
+    "paragraph": "Δες τι φτιάξαμε και πώς λειτουργεί. Μετά άνοιξε το ίδιο το site και δοκίμασέ το.",
+    "viewProject": "Δες το έργο",
+    "backToPortfolio": "Πίσω στο portfolio",
+    "projectNavLabel": "Πλοήγηση έργων",
+    "nextProject": "Επόμενο έργο: {name}",
+    "visitSite": "Επισκέψου το site",
+    "opensInNewTab": "(ανοίγει σε νέα καρτέλα)",
+    "aboutHeading": "Η επιχείρηση",
+    "locationLabel": "Τοποθεσία",
+    "servicesLabel": "Τι αναλάβαμε",
+    "goalsHeading": "Σκοπός της ιστοσελίδας",
+    "featuresHeading": "Πώς λειτουργεί",
+    "mobileHeading": "Το ίδιο άνετη στο κινητό",
+    "mobileParagraph": "Κάθε σελίδα προσαρμόζεται στην οθόνη, από τις υπηρεσίες μέχρι το ραντεβού και τη φόρμα επικοινωνίας.",
+    "deliverablesHeading": "Τι περιλαμβάνει",
+    "cta": {
+      "heading": "Θέλεις κάτι αντίστοιχο για τη δική σου επιχείρηση;",
+      "paragraph": "Πες μας τι χρειάζεσαι και θα σου προτείνουμε από πού να ξεκινήσεις.",
+      "button": "Ξεκίνα μαζί μας"
+    }
   },
   "aboutPage": {
     "metaTitle": "Ψηφιακό Studio για Μικρές Επιχειρήσεις",

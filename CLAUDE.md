@@ -403,8 +403,9 @@ system (glass-panel chrome + one distinct HTML/CSS/SVG/Motion scene per
 service, no stock/AI/raster imagery) — see
 src/components/services/service-visual.tsx and
 src/components/services/visuals/
-standalone Portfolio page (/portfolio, honest empty/coming-soon state, no
-fake projects)
+Portfolio overview (/portfolio) and case study pages (/portfolio/[slug]),
+driven by one data file per real client project — see
+src/content/projects/; never add fake projects or invented results
 standalone About us page (/about)
 standalone Contact page (/contact, shares the same ContactForm component as
 the homepage section)
