@@ -416,8 +416,9 @@ privacy policy page (/privacy) — text in src/content/privacy-policy.ts; every
 statement must match how data is really handled, so update it together with
 any change to the form, hosting or providers
 Cloudflare Workers build via OpenNext (wrangler.jsonc, open-next.config.ts;
-npm run cf:build) — prepared but not deployed, the live site is still on
-Vercel. The routing middleware is src/middleware.ts, not proxy.ts: OpenNext
+npm run cf:build) — live since 2026-12-28 on the underctrl-website Worker;
+deploy with npx opennextjs-cloudflare deploy, not plain wrangler deploy.
+Vercel is kept as a temporary fallback, see docs/cloudflare-migration.md. The routing middleware is src/middleware.ts, not proxy.ts: OpenNext
 supports Node.js proxy only experimentally
 custom 404 pages (locale-aware inside each locale, plus a bilingual
 root-level fallback for unmatched deep paths)
@@ -443,7 +444,6 @@ analytics
 cookie consent (no tracking cookies exist yet to need consent for)
 terms page (not drafted yet)
 SEO completion
-deployment
 native-speaker review of the Greek translations (AI-drafted, natural
 adaptation attempted, but not yet reviewed by a native speaker)
 20. Definition of Done

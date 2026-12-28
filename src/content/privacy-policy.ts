@@ -14,7 +14,7 @@ export type PolicySection = {
 type PrivacyPolicy = { intro: string; sections: PolicySection[] };
 
 /** Change this whenever the text below changes. */
-export const POLICY_UPDATED = "2026-12-27";
+export const POLICY_UPDATED = "2026-12-28";
 
 // Every statement describes how the site really works (see
 // src/app/actions/contact.ts, src/lib/rate-limit.ts and src/middleware.ts) or what a
@@ -81,15 +81,15 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           {
             term: "Cloudflare, Inc. (ΗΠΑ).",
-            text: "Φιλοξενεί το site, το προστατεύει από κακόβουλη κίνηση και επεξεργάζεται την υποβολή της φόρμας.",
+            text: "Φιλοξενεί το site, το προστατεύει από κακόβουλη κίνηση και επεξεργάζεται την υποβολή της φόρμας. Παραλαμβάνει επίσης όσα email φτάνουν στο hello@underctrl.gr και τα προωθεί στο Gmail μας.",
           },
           {
             term: "Resend (ΗΠΑ).",
-            text: "Μεταφέρει το μήνυμα της φόρμας στο email μας.",
+            text: "Στέλνει το μήνυμα της φόρμας στο hello@underctrl.gr και μεταφέρει τα email που στέλνουμε εμείς από αυτή τη διεύθυνση, όπως τις απαντήσεις μας.",
           },
           {
-            term: "Papaki.",
-            text: "Φιλοξενεί το email hello@underctrl.gr, όπου φτάνουν τα μηνύματα. Τα διαβάζουμε με εφαρμογή email, οπότε αντίγραφα υπάρχουν και στις συσκευές του υπευθύνου επεξεργασίας.",
+            term: "Google (Gmail).",
+            text: "Στον λογαριασμό μας στο Gmail αποθηκεύονται τα μηνύματα της φόρμας, τα email που μας στέλνεις και οι απαντήσεις μας. Στον Ευρωπαϊκό Οικονομικό Χώρο την υπηρεσία παρέχει η Google Ireland Limited, με τη δική της πολιτική απορρήτου. Αντίγραφα μπορεί να υπάρχουν και στις συσκευές του υπευθύνου επεξεργασίας.",
           },
         ],
         closing:
@@ -99,8 +99,8 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         id: "transfers",
         title: "Διαβίβαση εκτός Ευρωπαϊκής Ένωσης",
         paragraphs: [
-          "Η Cloudflare και η Resend είναι εταιρείες των ΗΠΑ, οπότε τα δεδομένα σου μπορεί να διαβιβαστούν εκεί. Η Resend αναφέρει ότι αποθηκεύει τα δεδομένα στις ΗΠΑ.",
-          "Και οι δύο δηλώνουν ότι συμμετέχουν στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ (EU-U.S. Data Privacy Framework). Οι συμβάσεις τους για την επεξεργασία δεδομένων περιλαμβάνουν και τις τυποποιημένες συμβατικές ρήτρες της Ευρωπαϊκής Επιτροπής. Για περισσότερες πληροφορίες ή για το πώς θα λάβεις αντίγραφο των εγγυήσεων, γράψε μας.",
+          "Η Cloudflare και η Resend είναι εταιρείες των ΗΠΑ, οπότε τα δεδομένα σου μπορεί να διαβιβαστούν εκεί. Η Resend αναφέρει ότι αποθηκεύει τα δεδομένα στις ΗΠΑ. Η Google αναφέρει ότι έχει servers σε όλο τον κόσμο και ότι μπορεί να επεξεργάζεται δεδομένα εκτός της χώρας σου.",
+          "Και οι τρεις δηλώνουν ότι συμμετέχουν στο Πλαίσιο Προστασίας Δεδομένων ΕΕ-ΗΠΑ (EU-U.S. Data Privacy Framework). Οι συμβάσεις της Cloudflare και της Resend για την επεξεργασία δεδομένων περιλαμβάνουν και τις τυποποιημένες συμβατικές ρήτρες της Ευρωπαϊκής Επιτροπής. Για περισσότερες πληροφορίες ή για το πώς θα λάβεις αντίγραφο των εγγυήσεων, γράψε μας.",
         ],
       },
       {
@@ -108,12 +108,12 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         title: "Για πόσο καιρό τα κρατάμε",
         items: [
           {
-            term: "Μηνύματα στο email μας.",
+            term: "Μηνύματα στο Gmail μας.",
             text: "Έως έξι μήνες μετά το τέλος της επικοινωνίας, μαζί με τις απαντήσεις μας. Τα κρατάμε περισσότερο μόνο αν χρειάζεται, για παράδειγμα επειδή ξεκινήσαμε συνεργασία, το απαιτεί ο νόμος ή υπάρχει νομική αξίωση.",
           },
           {
             term: "Αντίγραφα στη Resend.",
-            text: "Σύμφωνα με τον πάροχο, τα email και τα αρχεία καταγραφής διατηρούνται για 30 ημέρες.",
+            text: "Σύμφωνα με τον πάροχο, τα email και τα αρχεία καταγραφής διατηρούνται για 30 ημέρες. Αυτό αφορά τα μηνύματα της φόρμας και τα email που στέλνουμε από το hello@underctrl.gr.",
           },
           {
             term: "Αρχεία καταγραφής στη Cloudflare.",
@@ -223,15 +223,15 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           {
             term: "Cloudflare, Inc. (USA).",
-            text: "Hosts the site, protects it from malicious traffic and processes the form submission.",
+            text: "Hosts the site, protects it from malicious traffic and processes the form submission. It also receives email sent to hello@underctrl.gr and forwards it to our Gmail.",
           },
           {
             term: "Resend (USA).",
-            text: "Delivers the form message to our email.",
+            text: "Sends the form message to hello@underctrl.gr and carries the emails we send from that address, such as our replies.",
           },
           {
-            term: "Papaki.",
-            text: "Hosts the hello@underctrl.gr mailbox, where messages arrive. We read them in an email app, so copies also exist on the data controller's devices.",
+            term: "Google (Gmail).",
+            text: "Our Gmail account stores the form messages, the emails you send us and our replies. In the European Economic Area the service is provided by Google Ireland Limited, under its own privacy policy. Copies may also exist on the data controller's devices.",
           },
         ],
         closing:
@@ -241,8 +241,8 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         id: "transfers",
         title: "Transfers outside the European Union",
         paragraphs: [
-          "Cloudflare and Resend are US companies, so your data may be transferred there. Resend states that it stores data in the United States.",
-          "Both state that they take part in the EU-U.S. Data Privacy Framework. Their data processing agreements also include the European Commission's Standard Contractual Clauses. For more information, or to find out how to get a copy of the safeguards, write to us.",
+          "Cloudflare and Resend are US companies, so your data may be transferred there. Resend states that it stores data in the United States. Google states that it has servers around the world and may process data outside your country.",
+          "All three state that they take part in the EU-U.S. Data Privacy Framework. Cloudflare's and Resend's data processing agreements also include the European Commission's Standard Contractual Clauses. For more information, or to find out how to get a copy of the safeguards, write to us.",
         ],
       },
       {
@@ -250,12 +250,12 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         title: "How long we keep it",
         items: [
           {
-            term: "Messages in our mailbox.",
+            term: "Messages in our Gmail.",
             text: "Up to six months after our communication ends, together with our replies. We keep them longer only where needed, for example because we started working together, the law requires it or there is a legal claim.",
           },
           {
             term: "Copies at Resend.",
-            text: "According to the provider, emails and logs are kept for 30 days.",
+            text: "According to the provider, emails and logs are kept for 30 days. This covers the form messages and the emails we send from hello@underctrl.gr.",
           },
           {
             term: "Logs at Cloudflare.",
