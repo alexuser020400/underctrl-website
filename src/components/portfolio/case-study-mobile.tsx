@@ -18,13 +18,10 @@ export function CaseStudyMobile({
     <>
       <section className="pt-20 sm:pt-28">
         <div className="site-container">
-          <Reveal className="grid gap-5 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16">
+          <Reveal>
             <h2 className="display-font text-4xl font-semibold leading-tight tracking-[-0.045em] sm:text-6xl">
               {t("mobileHeading")}
             </h2>
-            <p className="max-w-md text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-base sm:leading-8">
-              {t("mobileParagraph")}
-            </p>
           </Reveal>
 
           <Reveal className="mt-12 sm:mt-16">

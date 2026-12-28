@@ -59,7 +59,7 @@ export function ProjectCard({
             {project.industry[locale]}
           </p>
           <h2
-            className={`display-font mt-3 font-semibold leading-none tracking-[-0.04em] ${featured ? "text-4xl sm:text-6xl" : "text-3xl sm:text-4xl"}`}
+            className="display-font mt-3 text-2xl font-semibold leading-tight tracking-[-0.03em] sm:text-3xl"
           >
             <Link
               href={`/portfolio/${project.slug}`}
@@ -71,12 +71,8 @@ export function ProjectCard({
         </div>
 
         <div>
-          <p className="max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8">
-            {project.summary[locale]}
-          </p>
           <ServiceTags
             services={project.services.map((service) => service[locale])}
-            className="mt-5"
           />
           <p
             aria-hidden="true"

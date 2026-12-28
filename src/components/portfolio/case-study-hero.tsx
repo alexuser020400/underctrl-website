@@ -37,35 +37,30 @@ export function CaseStudyHero({
             {t("backToPortfolio")}
           </Link>
 
-          <div className="mt-6 grid gap-8 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16">
+          <div className="mt-6 flex flex-col items-start gap-7 sm:flex-row sm:items-end sm:justify-between sm:gap-10">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--lime)]">
                 {project.industry[locale]}
               </p>
-              <h1 className="display-font mt-4 text-[clamp(3rem,11vw,6.5rem)] font-semibold leading-[0.92] tracking-[-0.055em]">
+              <h1 className="display-font mt-3 text-3xl font-semibold leading-tight tracking-[-0.04em] sm:text-5xl">
                 {project.name}
               </h1>
             </div>
-            <div>
-              <p className="max-w-xl text-lg leading-8 text-[var(--foreground)] sm:text-xl">
-                {project.headline[locale]}
-              </p>
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noopener"
-                className="group mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[var(--lime)] px-6 py-3 text-sm font-semibold transition duration-300 hover:scale-[1.03] hover:bg-[#d5ff68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--background)]"
-                style={{ color: "#111315" }}
-              >
-                {t("visitSite")}
-                <span className="sr-only">{t("opensInNewTab")}</span>
-                <ArrowUpRight
-                  aria-hidden="true"
-                  size={17}
-                  className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                />
-              </a>
-            </div>
+            <a
+              href={project.url}
+              target="_blank"
+              rel="noopener"
+              className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-[var(--lime)] px-6 py-3 text-sm font-semibold transition duration-300 hover:scale-[1.03] hover:bg-[#d5ff68] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lime)] focus-visible:ring-offset-4 focus-visible:ring-offset-[var(--background)]"
+              style={{ color: "#111315" }}
+            >
+              {t("visitSite")}
+              <span className="sr-only">{t("opensInNewTab")}</span>
+              <ArrowUpRight
+                aria-hidden="true"
+                size={17}
+                className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </a>
           </div>
         </Reveal>
 

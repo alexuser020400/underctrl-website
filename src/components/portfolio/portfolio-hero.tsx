@@ -15,15 +15,9 @@ export function PortfolioHero() {
           <span className="h-2 w-2 rounded-full bg-[var(--lime)] shadow-[0_0_15px_rgba(201,255,61,0.8)]" />
           {t("badge")}
         </p>
-        <div className="grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16">
-          <h1 className="display-font text-[clamp(2.5rem,8vw,4.5rem)] font-semibold leading-[0.95] tracking-[-0.045em]">
-            {t("headlinePlain")}{" "}
-            <span className="block text-[var(--lime)]">{t("headlineAccent")}</span>
-          </h1>
-          <p className="max-w-xl text-[0.98rem] leading-7 text-[var(--foreground-secondary)] sm:text-lg sm:leading-8">
-            {t("paragraph")}
-          </p>
-        </div>
+        <h1 className="display-font text-2xl font-semibold leading-tight tracking-[-0.03em] sm:text-3xl">
+          {t("headline")}
+        </h1>
       </Reveal>
     </section>
   );

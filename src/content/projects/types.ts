@@ -33,14 +33,11 @@ export type Project = {
   industry: Localized;
   location: Localized;
   services: Localized[];
-  summary: Localized;
   seo: { title: Localized; description: Localized };
   shareImage: ProjectImage;
   cover: DeviceImages;
   hero: DeviceImages;
-  headline: Localized;
   about: Localized;
-  goals: Localized[];
   features: ProjectFeature[];
   mobileScreens: ProjectImage[];
   deliverables: Localized[];

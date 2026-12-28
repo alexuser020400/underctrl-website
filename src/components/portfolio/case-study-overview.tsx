@@ -22,7 +22,10 @@ export function CaseStudyOverview({
           <p className="display-font mt-5 text-2xl font-medium leading-snug tracking-[-0.02em] sm:text-[2rem]">
             {project.about[locale]}
           </p>
-          <dl className="mt-10 grid gap-6 border-t border-white/10 pt-8 sm:grid-cols-[1fr_1.6fr]">
+        </Reveal>
+
+        <Reveal delay={0.1}>
+          <dl className="grid gap-6 border-t border-white/10 pt-8 sm:grid-cols-[1fr_1.6fr]">
             <div>
               <dt className="text-sm text-[var(--foreground-secondary)]">
                 {t("locationLabel")}
@@ -40,30 +43,6 @@ export function CaseStudyOverview({
               </dd>
             </div>
           </dl>
-        </Reveal>
-
-        <Reveal delay={0.1}>
-          <h2 className="text-sm font-semibold uppercase tracking-[0.1em] text-[var(--cyan)]">
-            {t("goalsHeading")}
-          </h2>
-          <ol className="mt-5 border-t border-white/10">
-            {project.goals.map((goal, index) => (
-              <li
-                key={goal.en}
-                className="flex items-baseline gap-5 border-b border-white/10 py-6"
-              >
-                <span
-                  aria-hidden="true"
-                  className="display-font text-lg font-semibold text-[var(--foreground-secondary)]"
-                >
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="display-font text-xl font-semibold leading-snug tracking-[-0.02em] sm:text-2xl">
-                  {goal[locale]}
-                </span>
-              </li>
-            ))}
-          </ol>
         </Reveal>
       </div>
     </section>

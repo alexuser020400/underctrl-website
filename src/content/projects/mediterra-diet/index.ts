@@ -35,10 +35,6 @@ export const mediterraDiet: Project = {
       en: "Cal.com booking integration",
     },
   ],
-  summary: {
-    el: "Μια ζεστή, καθαρή ιστοσελίδα όπου ο επισκέπτης βρίσκει την υπηρεσία που του ταιριάζει και κλείνει ραντεβού.",
-    en: "A warm, clear website where visitors find the service that suits them and book an appointment.",
-  },
   seo: {
     title: {
       el: "MediTerra Diet: Ιστοσελίδα Διαιτολόγου",
@@ -88,28 +84,10 @@ export const mediterraDiet: Project = {
       },
     },
   },
-  headline: {
-    el: "Από την πρώτη επίσκεψη μέχρι το ραντεβού, σε μία ιστοσελίδα.",
-    en: "From first visit to booked appointment, on one website.",
-  },
   about: {
     el: "Το MediTerra Diet είναι ένα διαιτολογικό γραφείο στην Ευκαρπία Θεσσαλονίκης. Προσφέρει εξατομικευμένη διατροφική υποστήριξη, με ξεχωριστές δράσεις για παιδιά και αθλητές.",
     en: "MediTerra Diet is a nutrition practice in Efkarpia, Thessaloniki. It offers personalised nutrition support, with dedicated programmes for children and athletes.",
   },
-  goals: [
-    {
-      el: "Να εξηγεί καθαρά κάθε υπηρεσία",
-      en: "Explain every service clearly",
-    },
-    {
-      el: "Να οδηγεί εύκολα στο ραντεβού",
-      en: "Make booking easy to reach",
-    },
-    {
-      el: "Να μιλά ξεχωριστά σε παιδιά και αθλητές",
-      en: "Speak separately to children and athletes",
-    },
-  ],
   features: [
     {
       title: {
